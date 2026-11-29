@@ -232,6 +232,7 @@ import { veilleIaCreativeMethode } from "@/content/articles/posts/veille-ia-crea
 import { commentIaGenereImage } from "@/content/articles/posts/comment-ia-genere-image";
 import { declarerContenuIaPlateformes } from "@/content/articles/posts/declarer-contenu-ia-plateformes";
 import { iaRemplaceVideastes } from "@/content/articles/posts/ia-remplace-videastes";
+import { erreursVideoIaEviter } from "@/content/articles/posts/erreurs-video-ia-eviter";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -474,4 +475,5 @@ export const articles: Article[] = [
   commentIaGenereImage,
   declarerContenuIaPlateformes,
   iaRemplaceVideastes,
+  erreursVideoIaEviter,
 ];
