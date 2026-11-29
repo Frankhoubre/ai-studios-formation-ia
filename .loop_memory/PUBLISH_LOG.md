@@ -2060,3 +2060,6 @@ Format : `DATE | TYPE | branche → main | commit | articles | déploiement`
 
 ## 2026-11-28 : ia-remplace-videastes
 - Ligne 64 du plan, KW « ia remplace vidéaste ». Commit `2e68ded`, IndexNow 270 URLs, prod 200. Édito appuyé sur le baromètre CNC studios numériques (juin 2026) et l'étude Afdas Créatifs & IAG (avril 2026), PDF lus en entier. 3 images corps (pages PDF CNC p. 11 et Afdas p. 20 rendues en image, frame Lost Garden ep1_02m53s). Passes humanizer + unslop-text + antislop-copywriting, scan-anti-ia OK. Hero Nano Banana 2 (87 Ko, premier jet) : mariage dans une grange vosgienne.
+
+## 2026-11-29 : erreurs-video-ia-eviter
+- Ligne 65 du plan, KW « erreurs vidéo ia ». Commit `9e22fcf`, IndexNow 271 URLs. 10 erreurs sur une seule scène (boulangère au four), tableau récap + 9 tableaux prompt avant/après + calcul de crédits Runway (720 contre 420). 3 captures (aide Runway Gen-4 x2, guide des prompts Google), routine en 8 étapes, CTA formation, aucune affiliation. Passes humanizer + unslop-text (score 54 au premier jet à cause des libellés Avant/Après en gras, remplacés par des tableaux, puis 0) + antislop-copywriting, scan-anti-ia OK. Gates verts.
