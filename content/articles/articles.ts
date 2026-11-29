@@ -220,6 +220,7 @@ import { geminiHistoriqueSansEntrainementIa } from "./posts/gemini-historique-sa
 import { chatgptChatWorkLimitesPartagees } from "./posts/chatgpt-chat-work-limites-partagees";
 import { madeByHumansLabelFaitParHumains } from "./posts/made-by-humans-label-fait-par-humains";
 import { cocaColaPubNoelSansIa } from "./posts/coca-cola-pub-noel-sans-ia";
+import { kandinskySr2UpscalerGratuit } from "./posts/kandinsky-sr-2-upscaler-gratuit";
 import { stockFootageIaVendre } from "@/content/articles/posts/stock-footage-ia-vendre";
 import { finalDraftAvis } from "@/content/articles/posts/final-draft-avis";
 import { miniatureYoutubeStrategieCtr } from "@/content/articles/posts/miniature-youtube-strategie-ctr";
@@ -462,6 +463,7 @@ export const articles: Article[] = [
   chatgptChatWorkLimitesPartagees,
   madeByHumansLabelFaitParHumains,
   cocaColaPubNoelSansIa,
+  kandinskySr2UpscalerGratuit,
   apprendreEcrireScenario,
   stockFootageIaVendre,
   finalDraftAvis,

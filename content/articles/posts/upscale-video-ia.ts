@@ -10,7 +10,7 @@ export const upscaleVideoIa: Article = {
   category: "ia-video",
   tags: ["upscale", "résolution", "4K"],
   date: "2026-07-09",
-  updatedAt: "2026-07-09",
+  updatedAt: "2026-11-29",
   readingTime: 18,
   author: { name: "Frank Houbre", url: "https://www.ai-studios.fr" },
   image: "/images/articles/upscale-video-ia.webp",
@@ -68,6 +68,10 @@ export const upscaleVideoIa: Article = {
     {
       type: "p",
       text: "La promesse est concrète : à la fin, tu sauras ce que l'upscale vidéo peut vraiment faire, pourquoi la cohérence temporelle est l'enjeu central, comment éviter le scintillement, et quand l'upscale est utile ou inutile. On parle de qualité perçue, pas seulement de pixels.",
+    },
+    {
+      type: "p",
+      text: "**Mise à jour du 29 novembre 2026 :** Kandinsky Lab a publié un upscaler vidéo gratuit sous licence MIT, en x2, x2,25 ou x4. Je l'explique dans mon article sur [Kandinsky SR 2.0](/blog/kandinsky-sr-2-upscaler-gratuit).",
     },
     {
       type: "p",
