@@ -10,7 +10,7 @@ export const ideogramTexteLisibleImagesIa: Article = {
   category: "ia-image",
   tags: ["Ideogram", "typographie", "texte dans l'image"],
   date: "2026-07-05",
-  updatedAt: "2026-07-05",
+  updatedAt: "2026-11-30",
   readingTime: 18,
   author: { name: "Frank Houbre", url: "https://www.ai-studios.fr" },
   image: "/images/articles/ideogram-texte-lisible-images-ia.webp",
@@ -72,6 +72,10 @@ export const ideogramTexteLisibleImagesIa: Article = {
     {
       type: "p",
       text: "Parce qu'un visuel avec un texte illisible ou fautif est inutilisable, surtout en pro. Maîtriser le texte dans l'image ouvre un monde de visuels, affiches, slogans, marques, que la plupart ratent.",
+    },
+    {
+      type: "p",
+      text: "**Mise à jour du 30 novembre 2026** : un modèle open source s'attaque aussi à ce problème. [SenseNova U1.6 relit le texte de ses propres affiches](/blog/sensenova-u1-6-affiches-ia-texte) et corrige les mots fautifs en gardant la mise en page.",
     },
     {
       type: "h2",
