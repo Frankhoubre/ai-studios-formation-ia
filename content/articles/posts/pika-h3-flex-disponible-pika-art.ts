@@ -20,7 +20,7 @@ export const pikaH3FlexDisponiblePikaArt: Article = {
   category: "actualites-ia",
   tags: ["Actualités IA", "pika", "pika h3 flex", "minimax h3", "vidéo ia", "open weights"],
   date: "2026-11-02",
-  updatedAt: "2026-11-02",
+  updatedAt: "2026-12-01",
   news: true,
   publishedTime: "09:10",
   readingTime: 7,
@@ -162,6 +162,10 @@ export const pikaH3FlexDisponiblePikaArt: Article = {
     {
       type: "p",
       text: "Sur un PC de créateur, oublie. Les composants de base de MiniMax H3 pèsent environ 210 Go et Pika a validé ses essais sur une carte H100 de 80 Go. La version ouverte s'arrête aussi à 768p : l'agrandissement jusqu'en 4K, la séparation des pistes audio et la réécriture des prompts restent chez Pika. Ces poids parlent surtout aux studios qui ont leurs propres serveurs et à ceux qui bricolent dans ComfyUI. Si tu débutes avec les nœuds, [mon guide ComfyUI pour débutant](/blog/comfyui-workflow-nodal-debutant) te donne les bases avant de t'y frotter.",
+    },
+    {
+      type: "p",
+      text: "Mise à jour du 1er décembre 2026 : la licence MiniMax H3 exclut l'Union européenne, et d'autres versions rapides du modèle sont sorties depuis. Je détaille ce que ça change pour toi dans [mon article sur MiniMax H3 en deux étapes et sa licence](/blog/minimax-h3-video-rapide-licence-europe).",
     },
     { type: "h2", id: "essayer", text: "Comment l'essayer cette semaine sans gaspiller" },
     {
