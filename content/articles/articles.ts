@@ -237,6 +237,7 @@ import { iaRemplaceVideastes } from "@/content/articles/posts/ia-remplace-videas
 import { erreursVideoIaEviter } from "@/content/articles/posts/erreurs-video-ia-eviter";
 import { challenge7JoursVideoIa } from "@/content/articles/posts/challenge-7-jours-video-ia";
 import { minimaxH3VideoRapideLicenceEurope } from "./posts/minimax-h3-video-rapide-licence-europe";
+import { cameraControlVideoIa } from "@/content/articles/posts/camera-control-video-ia";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -484,4 +485,5 @@ export const articles: Article[] = [
   erreursVideoIaEviter,
   challenge7JoursVideoIa,
   minimaxH3VideoRapideLicenceEurope,
+  cameraControlVideoIa,
 ];
