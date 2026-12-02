@@ -10,7 +10,7 @@ export const genererModeles3dIa: Article = {
   category: "workflow-creatif",
   tags: ["3D", "modèles 3D", "assets"],
   date: "2026-07-07",
-  updatedAt: "2026-07-07",
+  updatedAt: "2026-12-02",
   readingTime: 18,
   author: { name: "Frank Houbre", url: "https://www.ai-studios.fr" },
   image: "/images/articles/generer-modeles-3d-ia.webp",
@@ -73,6 +73,10 @@ export const genererModeles3dIa: Article = {
     {
       type: "p",
       text: "La promesse est concrète : à la fin, tu sauras ce que la 3D IA permet, ses usages réels, comment générer à partir de texte ou d'image, et comment finaliser tes assets. On parle d'un accélérateur de création 3D, pas d'un remplaçant total du métier.",
+    },
+    {
+      type: "p",
+      text: "**Mise à jour du 2 décembre 2026 :** Tencent a sorti Hy3D 3.6, qui vise justement des modèles plus faciles à retoucher. Je détaille ce qui change dans [mon article sur Tencent Hy3D 3.6](/blog/tencent-hy3d-3-6-modeles-3d-retouche).",
     },
     {
       type: "p",
