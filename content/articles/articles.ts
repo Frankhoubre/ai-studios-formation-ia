@@ -238,6 +238,7 @@ import { erreursVideoIaEviter } from "@/content/articles/posts/erreurs-video-ia-
 import { challenge7JoursVideoIa } from "@/content/articles/posts/challenge-7-jours-video-ia";
 import { minimaxH3VideoRapideLicenceEurope } from "./posts/minimax-h3-video-rapide-licence-europe";
 import { cameraControlVideoIa } from "@/content/articles/posts/camera-control-video-ia";
+import { restaurerVideoAncienneIa } from "@/content/articles/posts/restaurer-video-ancienne-ia";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -486,4 +487,5 @@ export const articles: Article[] = [
   challenge7JoursVideoIa,
   minimaxH3VideoRapideLicenceEurope,
   cameraControlVideoIa,
+  restaurerVideoAncienneIa,
 ];
