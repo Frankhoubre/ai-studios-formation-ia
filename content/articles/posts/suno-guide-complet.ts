@@ -10,7 +10,7 @@ export const sunoGuideComplet: Article = {
   category: "ia-video",
   tags: ["Suno", "musique IA", "guide outil", "droits d'auteur", "Suno Studio"],
   date: "2026-08-25",
-  updatedAt: "2026-08-25",
+  updatedAt: "2026-12-03",
   readingTime: 13,
   author: { name: "Frank Houbre", url: "https://www.ai-studios.fr" },
   image: "/images/articles/suno-guide-complet.webp",
@@ -65,6 +65,10 @@ export const sunoGuideComplet: Article = {
     {
       type: "p",
       text: "Le 3 septembre 2026, Suno met un quota sur les téléchargements. Sept fichiers à vie pour un compte gratuit, vingt par mois sur Pro, soixante sur Premier. Et la règle s'applique à toute la bibliothèque, y compris aux morceaux que tu as générés il y a six mois.",
+    },
+    {
+      type: "p",
+      text: "**Mise à jour du 3 décembre 2026 :** Suno ouvre plus de 40 chants de Noël du domaine public au remix. Je détaille ce que ça permet dans [mon article sur les remix de Noël de Suno](/blog/suno-remix-chants-noel-domaine-public).",
     },
     {
       type: "p",

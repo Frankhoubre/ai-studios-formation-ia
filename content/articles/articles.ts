@@ -238,6 +238,7 @@ import { erreursVideoIaEviter } from "@/content/articles/posts/erreurs-video-ia-
 import { challenge7JoursVideoIa } from "@/content/articles/posts/challenge-7-jours-video-ia";
 import { minimaxH3VideoRapideLicenceEurope } from "./posts/minimax-h3-video-rapide-licence-europe";
 import { tencentHy3d36Modeles3dRetouche } from "./posts/tencent-hy3d-3-6-modeles-3d-retouche";
+import { sunoRemixChantsNoelDomainePublic } from "./posts/suno-remix-chants-noel-domaine-public";
 import { cameraControlVideoIa } from "@/content/articles/posts/camera-control-video-ia";
 import { restaurerVideoAncienneIa } from "@/content/articles/posts/restaurer-video-ancienne-ia";
 
@@ -488,6 +489,7 @@ export const articles: Article[] = [
   challenge7JoursVideoIa,
   minimaxH3VideoRapideLicenceEurope,
   tencentHy3d36Modeles3dRetouche,
+  sunoRemixChantsNoelDomainePublic,
   cameraControlVideoIa,
   restaurerVideoAncienneIa,
 ];
