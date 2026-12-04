@@ -242,6 +242,7 @@ import { sunoRemixChantsNoelDomainePublic } from "./posts/suno-remix-chants-noel
 import { cameraControlVideoIa } from "@/content/articles/posts/camera-control-video-ia";
 import { restaurerVideoAncienneIa } from "@/content/articles/posts/restaurer-video-ancienne-ia";
 import { videoIaSonNatif } from "@/content/articles/posts/video-ia-son-natif";
+import { photosCorporateEquipeIa } from "@/content/articles/posts/photos-corporate-equipe-ia";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -494,4 +495,5 @@ export const articles: Article[] = [
   cameraControlVideoIa,
   restaurerVideoAncienneIa,
   videoIaSonNatif,
+  photosCorporateEquipeIa,
 ];
