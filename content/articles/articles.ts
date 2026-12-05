@@ -243,6 +243,7 @@ import { cameraControlVideoIa } from "@/content/articles/posts/camera-control-vi
 import { restaurerVideoAncienneIa } from "@/content/articles/posts/restaurer-video-ancienne-ia";
 import { videoIaSonNatif } from "@/content/articles/posts/video-ia-son-natif";
 import { photosCorporateEquipeIa } from "@/content/articles/posts/photos-corporate-equipe-ia";
+import { mannequinVirtuelIaMode } from "@/content/articles/posts/mannequin-virtuel-ia-mode";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -496,4 +497,5 @@ export const articles: Article[] = [
   restaurerVideoAncienneIa,
   videoIaSonNatif,
   photosCorporateEquipeIa,
+  mannequinVirtuelIaMode,
 ];
