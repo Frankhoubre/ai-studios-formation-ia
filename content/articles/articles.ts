@@ -239,6 +239,7 @@ import { challenge7JoursVideoIa } from "@/content/articles/posts/challenge-7-jou
 import { minimaxH3VideoRapideLicenceEurope } from "./posts/minimax-h3-video-rapide-licence-europe";
 import { tencentHy3d36Modeles3dRetouche } from "./posts/tencent-hy3d-3-6-modeles-3d-retouche";
 import { sunoRemixChantsNoelDomainePublic } from "./posts/suno-remix-chants-noel-domaine-public";
+import { youtubeMusiqueIaPaiementsAbonnements } from "./posts/youtube-musique-ia-paiements-abonnements";
 import { cameraControlVideoIa } from "@/content/articles/posts/camera-control-video-ia";
 import { restaurerVideoAncienneIa } from "@/content/articles/posts/restaurer-video-ancienne-ia";
 import { videoIaSonNatif } from "@/content/articles/posts/video-ia-son-natif";
@@ -493,6 +494,7 @@ export const articles: Article[] = [
   minimaxH3VideoRapideLicenceEurope,
   tencentHy3d36Modeles3dRetouche,
   sunoRemixChantsNoelDomainePublic,
+  youtubeMusiqueIaPaiementsAbonnements,
   cameraControlVideoIa,
   restaurerVideoAncienneIa,
   videoIaSonNatif,

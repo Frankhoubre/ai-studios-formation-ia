@@ -10,7 +10,7 @@ export const monetisationYoutubeContenuIa: Article = {
   category: "business-creatif",
   tags: ["youtube", "monétisation", "contenu ia", "programme partenaire", "déclaration ia"],
   date: "2026-10-10",
-  updatedAt: "2026-10-10",
+  updatedAt: "2026-12-06",
   readingTime: 11,
   author: { name: "Frank Houbre", url: "https://www.ai-studios.fr" },
   image: "/images/articles/monetisation-youtube-contenu-ia.webp",
@@ -72,6 +72,10 @@ export const monetisationYoutubeContenuIa: Article = {
     {
       type: "p",
       text: "Mon point de départ : **YouTube ne juge pas tes outils, il juge ce qu'un examinateur voit en ouvrant ta chaîne.** La déclaration IA et la monétisation relèvent de deux règles séparées, et la confusion entre les deux fait perdre plus de chaînes que l'IA elle-même.",
+    },
+    {
+      type: "p",
+      text: "**Mise à jour du 6 décembre 2026 :** YouTube exclut désormais les titres de musique entièrement IA des paiements liés aux abonnements Premium et Music. Ce qui change, et ce qui relève de la rumeur, dans [mon article sur la musique IA et YouTube](/blog/youtube-musique-ia-paiements-abonnements).",
     },
     {
       type: "h2",
