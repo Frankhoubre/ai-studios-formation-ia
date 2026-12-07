@@ -246,6 +246,7 @@ import { videoIaSonNatif } from "@/content/articles/posts/video-ia-son-natif";
 import { photosCorporateEquipeIa } from "@/content/articles/posts/photos-corporate-equipe-ia";
 import { mannequinVirtuelIaMode } from "@/content/articles/posts/mannequin-virtuel-ia-mode";
 import { videoIaTourisme } from "@/content/articles/posts/video-ia-tourisme";
+import { videoIaStyleAnime } from "@/content/articles/posts/video-ia-style-anime";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -502,4 +503,5 @@ export const articles: Article[] = [
   photosCorporateEquipeIa,
   mannequinVirtuelIaMode,
   videoIaTourisme,
+  videoIaStyleAnime,
 ];
