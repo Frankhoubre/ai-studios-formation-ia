@@ -18,7 +18,7 @@ export const studioJaduTheSentinelsSerieAnimeeIa: Article = {
   category: "actualites-ia",
   tags: ["Actualités IA", "studio jadu", "animation ia", "série animée", "youtube", "pré-production"],
   date: "2026-11-19",
-  updatedAt: "2026-11-19",
+  updatedAt: "2026-12-07",
   news: true,
   publishedTime: "10:00",
   readingTime: 5,
@@ -139,6 +139,10 @@ export const studioJaduTheSentinelsSerieAnimeeIa: Article = {
     {
       type: "p",
       text: "Et garde la leçon inverse en tête : une chaîne qui empile des vidéos générées à la chaîne, sans auteur ni découpage, n'a rien à voir avec ce modèle. J'en parlais dans [la vérité sur les chaînes YouTube automatisées](/blog/chaine-youtube-automatisee-ia).",
+    },
+    {
+      type: "p",
+      text: "**Mise à jour du 7 décembre 2026 :** les grandes agences s'y mettent aussi. Omnicom Advertising Asia lance un défi de micro-séries de six épisodes faites avec Leonardo.ai et diffusées sur TikTok. Le calendrier et ce que tu peux en tirer dans [mon article sur le défi micro-séries d'Omnicom](/blog/omnicom-defi-micro-series-ia-leonardo-tiktok)."
     },
     { type: "h2", id: "limites", text: "Ce qu'on ne sait pas" },
     {
