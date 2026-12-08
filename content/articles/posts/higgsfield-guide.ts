@@ -10,7 +10,7 @@ export const higgsfieldGuide: Article = {
   category: "ia-video",
   tags: ["higgsfield", "outils", "budget", "workflow"],
   date: "2026-10-04",
-  updatedAt: "2026-10-04",
+  updatedAt: "2026-12-08",
   readingTime: 10,
   author: { name: "Frank Houbre", url: "https://www.ai-studios.fr" },
   image: "/images/articles/higgsfield-guide.webp",
@@ -343,6 +343,10 @@ export const higgsfieldGuide: Article = {
       text: "Note ta date de recharge réelle dans ton agenda plutôt que de te fier au premier du mois. Et garde sous le coude une liste de générations non urgentes à passer en fin de cycle : tester un modèle que tu n'as jamais ouvert, refaire une miniature qui te chiffonne, sortir trois variantes d'une image qui marche. Ça vaut mieux que de regarder le compteur se vider tout seul.",
     },
 
+    {
+      type: "p",
+      text: "**Mise à jour du 8 décembre 2026** : selon Bloomberg, Higgsfield prépare une levée de fonds sur une valorisation d'environ 15 milliards de dollars. Les chiffres et ce que ça change pour toi sont dans [mon article sur la valorisation de Higgsfield](/blog/higgsfield-valorisation-15-milliards-video-ia).",
+    },
     { type: "h2", id: "faq", text: "Questions fréquentes" },
     {
       type: "h3",
