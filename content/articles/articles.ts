@@ -250,6 +250,7 @@ import { mannequinVirtuelIaMode } from "@/content/articles/posts/mannequin-virtu
 import { videoIaTourisme } from "@/content/articles/posts/video-ia-tourisme";
 import { videoIaStyleAnime } from "@/content/articles/posts/video-ia-style-anime";
 import { documentaireIaReconstitution } from "@/content/articles/posts/documentaire-ia-reconstitution";
+import { avatarsIaFormationEntreprise } from "@/content/articles/posts/avatars-ia-formation-entreprise";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -510,4 +511,5 @@ export const articles: Article[] = [
   videoIaTourisme,
   videoIaStyleAnime,
   documentaireIaReconstitution,
+  avatarsIaFormationEntreprise,
 ];
