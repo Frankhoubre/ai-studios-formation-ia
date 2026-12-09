@@ -16,7 +16,7 @@ export const instagramEditsMacMcpAgentsIa: Article = {
   category: "actualites-ia",
   tags: ["Actualités IA", "instagram", "edits", "montage vidéo", "mcp", "agents ia", "mac"],
   date: "2026-11-06",
-  updatedAt: "2026-11-21",
+  updatedAt: "2026-12-09",
   news: true,
   publishedTime: "09:45",
   readingTime: 6,
@@ -100,6 +100,10 @@ export const instagramEditsMacMcpAgentsIa: Article = {
     {
       type: "p",
       text: "*Mise à jour du 21 novembre 2026 : Google va plus loin avec Gemini pour Mac, qui pilote n'importe quelle appli par son interface. J'explique ce que ça change dans [l'article sur Gemini et l'usage de l'ordinateur](/blog/gemini-mac-agent-applications-creatifs).*",
+    },
+    {
+      type: "p",
+      text: "*Mise à jour du 9 décembre 2026 : Kapwing branche à son tour son éditeur vidéo sur Claude et ChatGPT par un MCP. L'agent sous-titre, traduit et double, et tu finis le montage. Le détail est dans [mon article sur le MCP de Kapwing](/blog/kapwing-mcp-montage-video-claude-chatgpt).*",
     },
     { type: "h2", id: "mcp", text: "Le MCP, la vraie nouveauté pour les agents IA" },
     {

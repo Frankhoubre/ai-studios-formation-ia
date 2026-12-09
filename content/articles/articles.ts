@@ -242,6 +242,7 @@ import { sunoRemixChantsNoelDomainePublic } from "./posts/suno-remix-chants-noel
 import { youtubeMusiqueIaPaiementsAbonnements } from "./posts/youtube-musique-ia-paiements-abonnements";
 import { omnicomDefiMicroSeriesIaLeonardoTiktok } from "./posts/omnicom-defi-micro-series-ia-leonardo-tiktok";
 import { higgsfieldValorisation15MilliardsVideoIa } from "./posts/higgsfield-valorisation-15-milliards-video-ia";
+import { kapwingMcpMontageVideoClaudeChatgpt } from "./posts/kapwing-mcp-montage-video-claude-chatgpt";
 import { cameraControlVideoIa } from "@/content/articles/posts/camera-control-video-ia";
 import { restaurerVideoAncienneIa } from "@/content/articles/posts/restaurer-video-ancienne-ia";
 import { videoIaSonNatif } from "@/content/articles/posts/video-ia-son-natif";
@@ -503,6 +504,7 @@ export const articles: Article[] = [
   youtubeMusiqueIaPaiementsAbonnements,
   omnicomDefiMicroSeriesIaLeonardoTiktok,
   higgsfieldValorisation15MilliardsVideoIa,
+  kapwingMcpMontageVideoClaudeChatgpt,
   cameraControlVideoIa,
   restaurerVideoAncienneIa,
   videoIaSonNatif,
