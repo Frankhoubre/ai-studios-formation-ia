@@ -10,7 +10,7 @@ export const ideogramTexteLisibleImagesIa: Article = {
   category: "ia-image",
   tags: ["Ideogram", "typographie", "texte dans l'image"],
   date: "2026-07-05",
-  updatedAt: "2026-11-30",
+  updatedAt: "2026-12-10",
   readingTime: 18,
   author: { name: "Frank Houbre", url: "https://www.ai-studios.fr" },
   image: "/images/articles/ideogram-texte-lisible-images-ia.webp",
@@ -76,6 +76,10 @@ export const ideogramTexteLisibleImagesIa: Article = {
     {
       type: "p",
       text: "**Mise à jour du 30 novembre 2026** : un modèle open source s'attaque aussi à ce problème. [SenseNova U1.6 relit le texte de ses propres affiches](/blog/sensenova-u1-6-affiches-ia-texte) et corrige les mots fautifs en gardant la mise en page.",
+    },
+    {
+      type: "p",
+      text: "*Mise à jour du 10 décembre 2026 : Ideogram publie les poids de son modèle 4.6 Dev, qui tourne en local sur une carte de 24 Go et retouche une image en une phrase. Attention à la licence pour un usage pro. Le détail est dans [mon article sur Ideogram 4.6 Dev](/blog/ideogram-4-6-dev-poids-ouverts-licence).*",
     },
     {
       type: "h2",
