@@ -252,6 +252,7 @@ import { videoIaTourisme } from "@/content/articles/posts/video-ia-tourisme";
 import { videoIaStyleAnime } from "@/content/articles/posts/video-ia-style-anime";
 import { documentaireIaReconstitution } from "@/content/articles/posts/documentaire-ia-reconstitution";
 import { avatarsIaFormationEntreprise } from "@/content/articles/posts/avatars-ia-formation-entreprise";
+import { serieVideosCoherentesBatch } from "@/content/articles/posts/serie-videos-coherentes-batch";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -514,4 +515,5 @@ export const articles: Article[] = [
   videoIaStyleAnime,
   documentaireIaReconstitution,
   avatarsIaFormationEntreprise,
+  serieVideosCoherentesBatch,
 ];
