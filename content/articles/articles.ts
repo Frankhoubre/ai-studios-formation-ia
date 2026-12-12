@@ -254,6 +254,7 @@ import { videoIaStyleAnime } from "@/content/articles/posts/video-ia-style-anime
 import { documentaireIaReconstitution } from "@/content/articles/posts/documentaire-ia-reconstitution";
 import { avatarsIaFormationEntreprise } from "@/content/articles/posts/avatars-ia-formation-entreprise";
 import { serieVideosCoherentesBatch } from "@/content/articles/posts/serie-videos-coherentes-batch";
+import { comfyuiVideoWorkflow } from "@/content/articles/posts/comfyui-video-workflow";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -518,4 +519,5 @@ export const articles: Article[] = [
   documentaireIaReconstitution,
   avatarsIaFormationEntreprise,
   serieVideosCoherentesBatch,
+  comfyuiVideoWorkflow,
 ];
