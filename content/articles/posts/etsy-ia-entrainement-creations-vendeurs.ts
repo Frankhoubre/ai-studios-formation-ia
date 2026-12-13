@@ -16,7 +16,7 @@ export const etsyIaEntrainementCreationsVendeurs: Article = {
   category: "actualites-ia",
   tags: ["Actualités IA", "etsy", "droits d'auteur", "entraînement ia", "vendre ses créations", "illustration"],
   date: "2026-11-22",
-  updatedAt: "2026-11-22",
+  updatedAt: "2026-12-13",
   news: true,
   publishedTime: "10:00",
   readingTime: 5,
@@ -62,6 +62,10 @@ export const etsyIaEntrainementCreationsVendeurs: Article = {
     {
       type: "p",
       text: "Tu vends tes illustrations, tes presets ou tes impressions sur Etsy ? Depuis un mois, une ligne de ses conditions d'utilisation inquiète beaucoup de créateurs : elle autorise Etsy et ses partenaires à **entraîner l'IA avec le contenu des vendeurs**. Des boutiques ont fermé. Et le 20 novembre, Etsy a annoncé qu'il allait revoir le texte.",
+    },
+    {
+      type: "p",
+      text: "*Mise à jour du 13 décembre 2026 : au Royaume-Uni, Getty Images a perdu en appel contre Stability AI, sans que la cour ne juge l'entraînement lui-même. [Ce que la décision règle et ce qu'elle laisse ouvert](/blog/getty-stability-ai-appel-uk-images-ia).*",
     },
     {
       type: "p",
