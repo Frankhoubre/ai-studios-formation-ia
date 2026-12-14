@@ -10,7 +10,7 @@ export const midjourneyV81MiseAJour: Article = {
   category: "ia-image",
   tags: ["midjourney", "actualité", "modèles image"],
   date: "2026-06-17",
-  updatedAt: "2026-06-18",
+  updatedAt: "2026-12-14",
   readingTime: 9,
   author: { name: "Frank Houbre", url: "https://www.ai-studios.fr" },
   image: "/images/articles/midjourney-v8-1-mise-a-jour.webp",
@@ -59,6 +59,10 @@ export const midjourneyV81MiseAJour: Article = {
     {
       type: "p",
       text: "Tu ouvres Midjourney ce matin et tes images ne sortent plus tout à fait pareil. Normal : depuis le 11 juin 2026, V8.1 est le modèle par défaut sur toute la plateforme, d'après les notes de version officielles. Pas un bouton à activer, une bascule automatique.",
+    },
+    {
+      type: "p",
+      text: "*Mise à jour du 14 décembre 2026 : Midjourney a depuis basculé tout le monde sur V9, avec des prompts quatre fois plus longs, un mode Thinking et un upscaler 4K. [Ce que V9 change pour tes images](/blog/midjourney-v9-nouveautes-workflow).*",
     },
     {
       type: "p",

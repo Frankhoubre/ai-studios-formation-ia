@@ -245,6 +245,7 @@ import { higgsfieldValorisation15MilliardsVideoIa } from "./posts/higgsfield-val
 import { kapwingMcpMontageVideoClaudeChatgpt } from "./posts/kapwing-mcp-montage-video-claude-chatgpt";
 import { ideogram46DevPoidsOuvertsLicence } from "./posts/ideogram-4-6-dev-poids-ouverts-licence";
 import { gettyStabilityAiAppelUkImagesIa } from "./posts/getty-stability-ai-appel-uk-images-ia";
+import { midjourneyV9NouveautesWorkflow } from "./posts/midjourney-v9-nouveautes-workflow";
 import { cameraControlVideoIa } from "@/content/articles/posts/camera-control-video-ia";
 import { restaurerVideoAncienneIa } from "@/content/articles/posts/restaurer-video-ancienne-ia";
 import { videoIaSonNatif } from "@/content/articles/posts/video-ia-son-natif";
@@ -512,6 +513,7 @@ export const articles: Article[] = [
   kapwingMcpMontageVideoClaudeChatgpt,
   ideogram46DevPoidsOuvertsLicence,
   gettyStabilityAiAppelUkImagesIa,
+  midjourneyV9NouveautesWorkflow,
   cameraControlVideoIa,
   restaurerVideoAncienneIa,
   videoIaSonNatif,
