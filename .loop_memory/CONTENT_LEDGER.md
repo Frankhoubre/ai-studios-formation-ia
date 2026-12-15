@@ -412,3 +412,4 @@ Date | Titre | Slug | Catégorie | Mot-clé principal | Mots-clés secondaires |
 - `comfyui-video-workflow` → `comfyui-workflow-nodal-debutant`, `image-to-video-ia-methode`, `stable-diffusion-debutant-demarrer` (corps : + `higgsfield-gpu-louer-carte-graphique-ia`, `seed-cfg-steps-reglages-image-ia`, `ideogram-4-6-dev-poids-ouverts-licence`)
 - `lora-produit-ecommerce` → `lora-entrainer-style-visage`, `photos-produit-ia-shooting`, `prompts-photo-produit` (corps : + `comfyui-workflow-nodal-debutant`, `video-produit-ecommerce-ia`)
 - `contrat-video-ia-client` → `workflow-client-brief-livraison-ia`, `fixer-prix-creation-ia-grille`, `vendre-videos-ia` (corps : + `musique-ia-droits-videos`, `deepfake-createur-droit`)
+- `temoignage-client-video-ia` → `ugc-ia-pour-marques`, `avatars-ia-ugc-presentateur-virtuel`, `contrat-video-ia-client` (corps : + `sous-titres-automatiques-ia-video`, `voix-off-ia-guide`)
