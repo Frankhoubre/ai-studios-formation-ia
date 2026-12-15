@@ -10,7 +10,7 @@ export const musiqueIaDroitsVideos: Article = {
   category: "workflow-creatif",
   tags: ["musique ia", "droits d'auteur", "suno", "youtube", "workflow"],
   date: "2026-09-09",
-  updatedAt: "2026-11-23",
+  updatedAt: "2026-12-15",
   readingTime: 12,
   author: { name: "Frank Houbre", url: "https://www.ai-studios.fr" },
   image: "/images/articles/musique-ia-droits-videos.webp",
@@ -64,6 +64,10 @@ export const musiqueIaDroitsVideos: Article = {
     {
       type: "p",
       text: "Tu finis une vidéo, tu poses dessus un morceau généré en trois minutes, et une question t'arrête juste avant de cliquer sur publier : est-ce que tu as le droit ? Tu cherches, et tu tombes sur quinze articles qui répètent « musique IA libre de droits » sans jamais dire ce que ça recouvre.",
+    },
+    {
+      type: "p",
+      text: "*Mise à jour du 15 décembre 2026 : ACE Music publie Flash, un modèle de musique qui tourne en local, avec une licence qui autorise l'usage commercial sous conditions. [Ce que sa licence permet pour tes vidéos](/blog/ace-music-v1-flash-musique-ia-locale).*",
     },
     {
       type: "p",
