@@ -261,6 +261,7 @@ import { comfyuiVideoWorkflow } from "@/content/articles/posts/comfyui-video-wor
 import { loraProduitEcommerce } from "@/content/articles/posts/lora-produit-ecommerce";
 import { contratVideoIaClient } from "@/content/articles/posts/contrat-video-ia-client";
 import { temoignageClientVideoIa } from "@/content/articles/posts/temoignage-client-video-ia";
+import { adapterSceneClassiqueCourtMetrageIa } from "@/content/articles/posts/adapter-scene-classique-court-metrage-ia";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -532,4 +533,5 @@ export const articles: Article[] = [
   loraProduitEcommerce,
   contratVideoIaClient,
   temoignageClientVideoIa,
+  adapterSceneClassiqueCourtMetrageIa,
 ];
