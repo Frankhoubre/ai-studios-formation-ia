@@ -262,6 +262,7 @@ import { comfyuiVideoWorkflow } from "@/content/articles/posts/comfyui-video-wor
 import { loraProduitEcommerce } from "@/content/articles/posts/lora-produit-ecommerce";
 import { contratVideoIaClient } from "@/content/articles/posts/contrat-video-ia-client";
 import { temoignageClientVideoIa } from "@/content/articles/posts/temoignage-client-video-ia";
+import { videoRecrutementIa } from "@/content/articles/posts/video-recrutement-ia";
 import { adapterSceneClassiqueCourtMetrageIa } from "@/content/articles/posts/adapter-scene-classique-court-metrage-ia";
 
 const beginnerArticles = JSON.parse(
@@ -535,5 +536,6 @@ export const articles: Article[] = [
   loraProduitEcommerce,
   contratVideoIaClient,
   temoignageClientVideoIa,
+  videoRecrutementIa,
   adapterSceneClassiqueCourtMetrageIa,
 ];
