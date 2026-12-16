@@ -10,7 +10,7 @@ export const doublageTraductionVideoIa: Article = {
   category: "ia-video",
   tags: ["doublage", "traduction", "multilingue"],
   date: "2026-07-02",
-  updatedAt: "2026-07-02",
+  updatedAt: "2026-12-16",
   readingTime: 18,
   author: { name: "Frank Houbre", url: "https://www.ai-studios.fr" },
   image: "/images/articles/doublage-traduction-video-ia.webp",
@@ -64,6 +64,10 @@ export const doublageTraductionVideoIa: Article = {
     {
       type: "p",
       text: "Toucher une audience dans une autre langue demandait jusqu'ici un studio de doublage, des comédiens, des traducteurs, un budget conséquent. L'IA bouleverse cela, elle permet de traduire et doubler une vidéo en une fraction du temps et du coût, parfois en conservant ta propre voix. Mais entre un doublage IA crédible et un résultat qui sonne bâclé, il y a une méthode. Ce guide te montre comment doubler et traduire une vidéo sans trahir le sens, le ton, ni la crédibilité.",
+    },
+    {
+      type: "p",
+      text: "*Mise à jour du 16 décembre 2026 : ElevenLabs a lancé Eleven Dubbing v2.5, qui double aussi les passages chantés sans séparer les pistes, avec 60 % d'erreurs de mots en moins selon l'éditeur. [Ce que ça change pour tes vidéos](/blog/eleven-dubbing-v2-5-doublage-ia-chansons).*",
     },
     {
       type: "p",
