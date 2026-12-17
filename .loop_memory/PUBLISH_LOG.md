@@ -2112,3 +2112,6 @@ Format : `DATE | TYPE | branche → main | commit | articles | déploiement`
 
 ## 2026-12-16 : video-recrutement-ia
 - Ligne 81 du plan, KW « vidéo recrutement ia ». Commit `933372d`, IndexNow 302 URLs (HTTP 200), prod 200. Use case RH : vrais salariés + IA de fabrication, règles de l'offre d'emploi appliquées à la vidéo, AI Act annexe III 4(a) sur la diffusion ciblée (haut risque au 02/12/2027) contre la marque employeur hors champ, méthode 7 étapes, 4 erreurs. 3 captures du 16/12 (service-public F39133, AI Act Service Desk Employment x2). Hero Nano Banana 2 toit de zinc à Rouen.
+
+## 2026-12-17 : recycler-contenu-ia-formats
+- Ligne 82 du plan, KW « recycler contenu ia ». Commit `1681caa`, IndexNow 303 URLs (HTTP 200). Méthode multi-format (10 formats depuis une vidéo longue), règles Google spam à grande échelle, doublage automatique YouTube, documents LinkedIn. 3 captures du 17/12 sans cookies acceptés (Google spam, YouTube doublage, LinkedIn documents). npm install nécessaire avant le build (dépendance @sentry/nextjs ajoutée par le commit 7a7c424). Passes humanizer + unslop-text (score 5, faux positifs « utilisation ») + antislop-copywriting, scan-anti-ia OK. Hero Nano Banana 2 (116 Ko, premier jet).
