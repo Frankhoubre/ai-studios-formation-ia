@@ -264,6 +264,7 @@ import { contratVideoIaClient } from "@/content/articles/posts/contrat-video-ia-
 import { temoignageClientVideoIa } from "@/content/articles/posts/temoignage-client-video-ia";
 import { videoRecrutementIa } from "@/content/articles/posts/video-recrutement-ia";
 import { adapterSceneClassiqueCourtMetrageIa } from "@/content/articles/posts/adapter-scene-classique-court-metrage-ia";
+import { recyclerContenuIaFormats } from "@/content/articles/posts/recycler-contenu-ia-formats";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -538,4 +539,5 @@ export const articles: Article[] = [
   temoignageClientVideoIa,
   videoRecrutementIa,
   adapterSceneClassiqueCourtMetrageIa,
+  recyclerContenuIaFormats,
 ];
