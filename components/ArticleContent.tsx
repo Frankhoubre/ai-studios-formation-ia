@@ -62,7 +62,7 @@ export function ArticleContent({
             <h2
               key={`${block.id}-${i}`}
               id={block.id}
-              className="font-display mt-14 scroll-mt-28 text-2xl font-semibold tracking-tight text-text before:mb-4 before:block before:h-[3px] before:w-10 before:rounded-full before:bg-gradient-to-r before:from-brand before:to-accent-rose before:content-[''] first:mt-0 md:mt-16 md:text-[2rem] md:leading-tight"
+              className="font-display mt-14 scroll-mt-28 border-t border-border-subtle pt-8 text-2xl font-semibold tracking-tight text-text first:mt-0 first:border-t-0 first:pt-0 md:mt-16 md:text-[1.9rem] md:leading-tight"
             >
               {block.text}
             </h2>
@@ -162,7 +162,14 @@ export function ArticleContent({
           );
         }
         if (block.type === "verdict") {
-          return <Verdict key={`verdict-${i}`} block={block} />;
+          const hasPriorH2 = blocks.slice(0, i).some((b) => b.type === "h2");
+          return (
+            <Verdict
+              key={`verdict-${i}`}
+              block={block}
+              headingLevel={hasPriorH2 ? 3 : 2}
+            />
+          );
         }
         if (block.type === "methodology") {
           return <Methodology key={`methodology-${i}`} block={block} />;
@@ -192,7 +199,7 @@ export function ArticleContent({
           return (
             <blockquote
               key={`${block.text.slice(0, 48)}-${i}`}
-              className="my-9 rounded-r-2xl border-l-[3px] border-brand-bright bg-gradient-to-r from-brand/15 to-transparent px-5 py-4 text-text md:px-6 md:py-5"
+              className="my-9 rounded-r-xl border-l-2 border-brand-bright bg-bg-secondary px-5 py-4 text-text md:px-6 md:py-5"
             >
               <p className="leading-relaxed">
                 <RichParagraph text={block.text} />

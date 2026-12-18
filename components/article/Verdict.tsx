@@ -40,15 +40,23 @@ function PointList({
   );
 }
 
-export function Verdict({ block }: { block: ArticleVerdict }) {
+export function Verdict({
+  block,
+  headingLevel = 3,
+}: {
+  block: ArticleVerdict;
+  /** 2 lorsque le verdict apparaît avant le premier H2 de l'article. */
+  headingLevel?: 2 | 3;
+}) {
+  const Heading = headingLevel === 2 ? "h2" : "h3";
   const link = block.lien ? classifyLink(block.lien.href, { sponsored: block.lien.sponsored }) : null;
   const buttonClass =
-    "inline-flex min-h-11 items-center rounded-full bg-[#7c3aed] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#6d28d9]";
+    "inline-flex min-h-11 items-center rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-bg-primary transition hover:bg-text-soft";
   return (
     <section className="my-10 rounded-2xl border border-border-subtle bg-bg-secondary p-5 md:p-7">
-      <h3 className="font-display text-xl font-semibold text-text md:text-2xl">
+      <Heading className="font-display text-xl font-semibold text-text md:text-2xl">
         {block.title ?? "Notre verdict"}
-      </h3>
+      </Heading>
       <p className="mt-4 text-[15px] leading-relaxed text-text-soft md:text-base">
         <span className="font-semibold text-text">Pour qui : </span>
         <RichParagraph text={block.pourQui} />

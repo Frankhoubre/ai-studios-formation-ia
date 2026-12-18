@@ -110,6 +110,7 @@ export function BlogListing({ page }: { page: number }) {
             key={a.slug}
             article={a}
             eager={i < 3}
+            priority={i === 0}
             featured={page <= 1 && i === 0}
           />
         ))}

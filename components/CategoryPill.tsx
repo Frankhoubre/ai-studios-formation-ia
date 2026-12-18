@@ -14,10 +14,10 @@ export function CategoryPill({
   asLink?: boolean;
 }) {
   const className = cn(
-    "inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium transition",
+    "inline-flex min-h-7 items-center rounded-full border px-3 py-1 text-[12px] font-medium transition",
     active
-      ? "border-brand/50 bg-brand/20 text-text"
-      : "border-border-subtle bg-card text-text-soft",
+      ? "border-brand-bright/50 bg-brand/20 text-text"
+      : "border-border-subtle bg-white/[0.04] text-text-soft",
   );
   if (!asLink) return <span className={className}>{label}</span>;
   return (
@@ -26,7 +26,7 @@ export function CategoryPill({
       // Zone tactile étendue à 44 px de haut sans grossir la pastille.
       className={cn(
         className,
-        "relative z-10 after:absolute after:-inset-x-1 after:-inset-y-[10px] after:content-[''] hover:border-brand/30 hover:text-text",
+        "relative z-10 after:absolute after:-inset-x-1 after:-inset-y-[8px] after:content-[''] hover:border-white/25 hover:text-text",
       )}
     >
       {label}

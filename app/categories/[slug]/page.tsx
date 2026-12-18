@@ -119,6 +119,7 @@ export default async function CategoryPage({ params }: Props) {
             key={a.slug}
             article={a}
             eager={i < 3}
+            priority={i === 0}
             featured={i === 0 && posts.length >= 3}
           />
         ))}

@@ -8,7 +8,7 @@ import {
   articlePublishedAt,
   articleWasUpdated,
 } from "@/lib/seo";
-import { formatFrenchDate } from "@/lib/utils";
+import { formatFrenchDate, formatFrenchTypography } from "@/lib/utils";
 import { CategoryPill } from "@/components/CategoryPill";
 
 function initials(name: string): string {
@@ -36,8 +36,8 @@ export function ArticleHero({ article }: { article: Article }) {
           {article.readingTime} min de lecture
         </span>
       </div>
-      <h1 className="font-display mt-4 max-w-4xl text-[1.9rem] font-semibold leading-[1.12] tracking-tight text-text sm:text-4xl md:mt-5 md:text-[2.75rem] lg:text-[3.25rem] lg:leading-[1.08]">
-        {article.title}
+      <h1 className="font-display mt-4 max-w-4xl text-[1.9rem] font-semibold leading-[1.1] tracking-[-0.025em] text-text sm:text-4xl md:mt-5 md:text-[2.75rem] lg:text-[3.15rem] lg:leading-[1.07]">
+        {formatFrenchTypography(article.title)}
       </h1>
       <p className="mt-4 max-w-3xl text-[17px] leading-relaxed text-text-soft md:mt-5 md:text-xl md:leading-relaxed">
         {article.description}
@@ -46,7 +46,7 @@ export function ArticleHero({ article }: { article: Article }) {
       <div className="mt-6 flex items-center gap-3">
         <span
           aria-hidden="true"
-          className="font-display inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-brand to-accent-rose text-sm font-semibold text-white"
+          className="font-display inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/15 bg-bg-elevated text-xs font-semibold tracking-wider text-brand-bright"
         >
           {initials(article.author.name)}
         </span>
@@ -70,7 +70,7 @@ export function ArticleHero({ article }: { article: Article }) {
               <span className="hidden sm:inline">, fondateur d’AI Studios</span>
             ) : null}
           </p>
-          <p className="mt-1 text-text-muted">
+          <p className="mt-0.5 text-[13px] text-text-muted">
             Publié le{" "}
             <time dateTime={articlePublishedAt(article)}>
               {formatFrenchDate(article.date)}
@@ -88,7 +88,7 @@ export function ArticleHero({ article }: { article: Article }) {
         </div>
       </div>
 
-      <div className="relative mt-7 aspect-[16/9] w-full overflow-hidden rounded-2xl border border-border-subtle bg-bg-secondary shadow-[0_40px_120px_-60px_rgba(139,92,246,0.55)] md:mt-9 md:rounded-3xl lg:aspect-[21/9]">
+      <div className="relative mt-7 aspect-[16/9] w-full overflow-hidden rounded-2xl border border-border-subtle bg-bg-secondary md:mt-9 lg:aspect-[21/9]">
         <Image
           src={article.image}
           alt={article.imageAlt}

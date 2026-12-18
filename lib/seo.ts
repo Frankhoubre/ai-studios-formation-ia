@@ -75,6 +75,12 @@ export function resolvePageTitle(
   return clean;
 }
 
+const rssAlternateTypes = {
+  "application/rss+xml": [
+    { url: `${SITE_URL}/feed.xml`, title: "AI Studios Blog, flux RSS" },
+  ],
+};
+
 const indexableRobots: Metadata["robots"] = {
   index: true,
   follow: true,
@@ -232,7 +238,7 @@ export function buildMetadata({
     title: absoluteTitle || title ? { absolute: resolvedTitle } : undefined,
     description: metaDescription,
     keywords: keywords?.length ? keywords : undefined,
-    alternates: { canonical: url },
+    alternates: { canonical: url, types: rssAlternateTypes },
     authors: [{ name: AUTHOR_NAME, url: AUTHOR_URL }],
     creator: AUTHOR_NAME,
     publisher: ORG_NAME,
@@ -267,7 +273,7 @@ export function articleMetadata(article: Article): Metadata {
     title: { absolute: ogTitle },
     description: metaDescription,
     keywords: article.keywords,
-    alternates: { canonical: url },
+    alternates: { canonical: url, types: rssAlternateTypes },
     authors: [{ name: article.author.name, url: articleAuthorUrl(article) }],
     creator: article.author.name,
     publisher: ORG_NAME,
@@ -316,19 +322,11 @@ export function buildRootMetadata(): Metadata {
     alternates: {
       canonical: SITE_URL,
       languages: { "fr-FR": SITE_URL },
-      types: {
-        "application/rss+xml": [
-          { url: `${SITE_URL}/feed.xml`, title: "AI Studios Blog, flux RSS" },
-        ],
-      },
+      types: rssAlternateTypes,
     },
     authors: [{ name: AUTHOR_NAME, url: AUTHOR_URL }],
     creator: AUTHOR_NAME,
     publisher: ORG_NAME,
-    icons: {
-      icon: [{ url: absoluteUrl(ORG_LOGO), sizes: "512x512", type: "image/png" }],
-      apple: [{ url: absoluteUrl(ORG_LOGO), sizes: "512x512", type: "image/png" }],
-    },
     formatDetection: {
       telephone: false,
       email: false,

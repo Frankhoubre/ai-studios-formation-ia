@@ -57,8 +57,8 @@ export function TableOfContents({ entries }: { entries: Entry[] }) {
   return (
     <>
       {/* Mobile: collapsed by default so it never pushes the article down */}
-      <details className="group rounded-2xl border border-border-subtle bg-card/80 lg:hidden">
-        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between px-5 text-[13px] font-semibold uppercase tracking-wider text-text-muted [&::-webkit-details-marker]:hidden">
+      <details className="group rounded-2xl border border-border-subtle bg-bg-secondary lg:hidden">
+        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between px-5 text-[12px] font-semibold uppercase tracking-[0.14em] text-text-muted [&::-webkit-details-marker]:hidden">
           Sommaire
           <span
             aria-hidden="true"
@@ -73,9 +73,9 @@ export function TableOfContents({ entries }: { entries: Entry[] }) {
       {/* Desktop: sticky outline with scroll-spy */}
       <nav
         aria-label="Sommaire"
-        className="hidden max-h-[calc(100vh-21rem)] overflow-y-auto overscroll-contain rounded-2xl border border-border-subtle bg-card/80 p-5 lg:block"
+        className="hidden max-h-[calc(100vh-21rem)] overflow-y-auto overscroll-contain rounded-2xl border border-border-subtle bg-bg-secondary p-5 lg:block"
       >
-        <p className="text-xs font-semibold uppercase tracking-wider text-text-muted">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-text-muted">
           Sommaire
         </p>
         {list}

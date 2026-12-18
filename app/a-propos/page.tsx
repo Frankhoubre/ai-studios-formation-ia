@@ -5,8 +5,8 @@ import { SEOJsonLd } from "@/components/SEOJsonLd";
 import {
   AUTHOR_NAME,
   FORMATION_FREE_URL,
+  FRANK_SITE_URL,
   MAIN_SITE_URL,
-  PODCAST_URL,
   SKOOL_COMMUNITY_URL,
   VOIDBORN_AWARDS,
   YOUTUBE_URL,
@@ -75,7 +75,7 @@ export default function AboutPage() {
       <div className="mt-10 flex flex-col gap-3 sm:flex-row">
         <Link
           href="/blog"
-          className="inline-flex min-h-12 items-center justify-center rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-bright"
+          className="inline-flex min-h-12 items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-bg-primary transition hover:bg-zinc-200"
         >
           Lire les guides
         </Link>
@@ -83,7 +83,7 @@ export default function AboutPage() {
           href={FORMATION_FREE_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex min-h-12 items-center justify-center rounded-full border border-border-subtle px-6 py-3 text-sm font-semibold text-text transition hover:border-brand/40"
+          className="inline-flex min-h-12 items-center justify-center rounded-full border border-border-strong px-6 py-3 text-sm font-medium text-text transition hover:border-white/30"
         >
           Formation gratuite
         </a>
@@ -153,12 +153,12 @@ export default function AboutPage() {
           </li>
           <li>
             <a
-              href={PODCAST_URL}
+              href={FRANK_SITE_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-brand-bright underline underline-offset-2 hover:text-accent-rose"
+              className="text-brand-bright underline underline-offset-2 hover:text-text"
             >
-              Podcast Les Créateurs IA
+              frankhoubre.com
             </a>
           </li>
         </ul>

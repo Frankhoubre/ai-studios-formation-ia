@@ -24,3 +24,13 @@ export function displayHost(href: string): string {
     return href;
   }
 }
+
+/**
+ * Espace insécable devant la ponctuation double française (: ; ? ! ») et après «
+ * pour éviter un « : » orphelin en début de ligne sur mobile.
+ */
+export function formatFrenchTypography(text: string): string {
+  return text
+    .replace(/ ([;:?!»])/g, "\u00A0$1")
+    .replace(/« /g, "«\u00A0");
+}

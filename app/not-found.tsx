@@ -26,13 +26,13 @@ export default function NotFound() {
       <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
         <Link
           href="/blog"
-          className="inline-flex justify-center rounded-full bg-brand px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-bright"
+          className="inline-flex min-h-11 items-center justify-center rounded-full bg-white px-6 py-3 text-sm font-semibold text-bg-primary transition hover:bg-zinc-200"
         >
           Voir le blog
         </Link>
         <Link
           href="/"
-          className="inline-flex justify-center rounded-full border border-border-subtle px-6 py-3 text-sm font-semibold text-text transition hover:border-brand/40"
+          className="inline-flex min-h-11 items-center justify-center rounded-full border border-border-strong px-6 py-3 text-sm font-medium text-text transition hover:border-white/30"
         >
           Retour à l’accueil
         </Link>

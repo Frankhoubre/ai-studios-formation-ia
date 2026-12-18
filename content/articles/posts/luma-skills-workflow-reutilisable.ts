@@ -119,7 +119,7 @@ export const lumaSkillsWorkflowReutilisable: Article = {
     },
     {
       type: "p",
-      text: "Pour le détail de la fonctionnalité, réfère-toi à la source officielle, la page [Intro to Luma Skills](https://lumalabs.ai/learning-center/articles/intro-to-luma-skills). Les fonctions évoluent vite, vérifie ce qui est disponible dans ton offre avant d'appuyer tout un workflow client dessus.",
+      text: "Pour le détail de la fonctionnalité, réfère-toi à la documentation officielle dans le [Learning Center de Luma](https://lumalabs.ai/learning-center). Les fonctions évoluent vite, vérifie ce qui est disponible dans ton offre avant d'appuyer tout un workflow client dessus.",
     },
     {
       type: "h2",

@@ -85,7 +85,7 @@ export function StickyFormationBar() {
           : "pointer-events-none translate-y-full opacity-0"
       }`}
     >
-      <div className="mx-auto flex max-w-xl items-center gap-2 rounded-2xl border border-brand/40 bg-bg-secondary/95 py-2 pl-4 pr-1 shadow-[0_-8px_40px_-12px_rgba(0,0,0,0.8)] backdrop-blur-md">
+      <div className="mx-auto flex max-w-xl items-center gap-2 rounded-2xl border border-white/15 bg-bg-secondary/95 py-2 pl-4 pr-1 shadow-[0_-8px_40px_-12px_rgba(0,0,0,0.85)] backdrop-blur-xl">
         <p className="min-w-0 flex-1 text-[13px] leading-snug text-text-soft">
           <span className="block font-semibold text-text">
             Formation IA gratuite
@@ -95,7 +95,7 @@ export function StickyFormationBar() {
         <CtaLink
           href={FORMATION_FREE_URL}
           placement="article-sticky"
-          className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-r from-brand to-brand-bright px-4 text-sm font-semibold text-white"
+          className="inline-flex min-h-10 shrink-0 items-center justify-center rounded-full bg-white px-4 text-sm font-semibold text-bg-primary transition hover:bg-zinc-200"
         >
           Y accéder
         </CtaLink>

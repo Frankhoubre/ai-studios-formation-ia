@@ -64,12 +64,19 @@ export default function PolitiqueCookiesPage() {
           sans eux le mécanisme de consentement ne pourrait pas fonctionner.
         </li>
         <li>
-          <strong className="text-text-soft">Cookies de mesure d’audience</strong>{" "}
-          : ils ne sont déposés que si vous les acceptez (bouton « Tout accepter »
-          ou case cochée dans « Personnaliser »). À ce jour, le blog peut fonctionner
-          sans déployer de solution d’analyse : si un outil de statistiques est
-          ajouté ultérieurement, il ne sera chargé qu’après consentement explicite
-          pour cette finalité.
+          <strong className="text-text-soft">Mesure d’audience sans cookie</strong>{" "}
+          : nous utilisons Vercel Web Analytics pour suivre la fréquentation
+          globale du blog (pages vues, provenance agrégée). Cette mesure ne
+          dépose aucun cookie ni identifiant publicitaire sur votre appareil et
+          ne permet pas de vous suivre d’un site à l’autre.
+        </li>
+        <li>
+          <strong className="text-text-soft">Cookies de mesure d’audience complémentaires</strong>{" "}
+          : ils ne sont déposés que si vous les acceptez (bouton « Accepter »
+          ou case cochée dans « Personnaliser »). À ce jour, aucun cookie tiers
+          de mesure d’audience ou de publicité n’est déposé sur ce blog : si un
+          outil soumis à consentement est ajouté ultérieurement, il ne sera
+          chargé qu’après accord explicite.
         </li>
       </ul>
 

@@ -12,6 +12,22 @@ import { getCategoryBySlug } from "@/lib/categories";
  * une page statique.
  */
 export function proxy(request: NextRequest) {
+  const host = (
+    request.headers.get("x-forwarded-host") ??
+    request.headers.get("host") ??
+    ""
+  )
+    .split(":")[0]
+    .toLowerCase();
+
+  if (host === "ai-studios-formation-ia.vercel.app") {
+    const target = new URL(
+      `${request.nextUrl.pathname}${request.nextUrl.search}`,
+      "https://blog.ai-studios.fr",
+    );
+    return NextResponse.redirect(target, 308);
+  }
+
   const bot = detectAiCrawler(request.headers.get("user-agent"));
   if (bot) {
     console.log(

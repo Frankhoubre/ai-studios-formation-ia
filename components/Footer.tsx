@@ -5,25 +5,29 @@ import { categories } from "@/lib/categories";
 import {
   AUTHOR_NAME,
   FORMATION_FREE_URL,
+  FRANK_SITE_URL,
   MAIN_SITE_URL,
   SKOOL_COMMUNITY_URL,
   YOUTUBE_URL,
 } from "@/lib/constants";
 
 const linkClass =
-  "inline-flex min-h-11 items-center text-sm text-text-soft transition hover:text-brand-bright md:min-h-0 md:py-1.5";
+  "inline-flex min-h-11 items-center text-sm text-text-muted transition hover:text-text md:min-h-0 md:py-1.5";
 const titleClass =
-  "text-[13px] font-semibold uppercase tracking-[0.12em] text-text-muted";
+  "text-[11px] font-semibold uppercase tracking-[0.14em] text-text-muted";
 
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="mt-20 border-t border-border-subtle bg-bg-secondary radial-glow-soft">
+    <footer className="mt-20 border-t border-border-subtle bg-bg-secondary">
       <div className="mx-auto max-w-6xl px-4 pb-10 pt-14 md:px-6 md:pt-16">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,2fr)] lg:gap-16">
           <div>
-            <p className="font-display text-xl font-semibold text-text">
-              AI Studios <span className="text-brand-bright">Blog</span>
+            <p className="font-display inline-flex items-center gap-2 text-lg font-semibold tracking-tight text-text">
+              <span>AI Studios</span>
+              <span className="rounded-md border border-white/12 bg-white/[0.04] px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-brand-bright">
+                Blog
+              </span>
             </p>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-text-muted">
               Le blog francophone pour apprendre l’IA créative sans rendu
@@ -31,7 +35,7 @@ export function Footer() {
               Écrit par{" "}
               <Link
                 href="/a-propos"
-                className="text-text-soft underline decoration-white/25 underline-offset-[3px] transition hover:text-brand-bright"
+                className="text-text-soft underline decoration-white/25 underline-offset-[3px] transition hover:text-text"
               >
                 {AUTHOR_NAME}
               </Link>
@@ -40,7 +44,7 @@ export function Footer() {
             <CtaLink
               href={FORMATION_FREE_URL}
               placement="footer"
-              className="mt-6 inline-flex min-h-12 items-center justify-center rounded-full bg-gradient-to-r from-brand to-brand-bright px-6 text-sm font-semibold text-white transition hover:brightness-110"
+              className="mt-6 inline-flex min-h-11 items-center justify-center rounded-full bg-white px-5 text-sm font-semibold text-bg-primary transition hover:bg-zinc-200"
             >
               Accéder à la formation gratuite
             </CtaLink>
@@ -52,7 +56,11 @@ export function Footer() {
               <ul className="mt-2 md:mt-4">
                 {categories.map((c) => (
                   <li key={c.slug}>
-                    <Link href={`/categories/${c.slug}`} className={linkClass}>
+                    <Link
+                      href={`/categories/${c.slug}`}
+                      prefetch={false}
+                      className={linkClass}
+                    >
                       {c.name}
                     </Link>
                   </li>
@@ -60,7 +68,7 @@ export function Footer() {
               </ul>
             </nav>
             <nav aria-label="AI Studios">
-              <p className={titleClass}>AI Studios</p>
+              <p className={titleClass}>Écosystème</p>
               <ul className="mt-2 md:mt-4">
                 <li>
                   <CtaLink
@@ -88,7 +96,17 @@ export function Footer() {
                     rel="noopener"
                     className={linkClass}
                   >
-                    Site principal
+                    Site AI Studios
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={FRANK_SITE_URL}
+                    target="_blank"
+                    rel="noopener"
+                    className={linkClass}
+                  >
+                    frankhoubre.com
                   </a>
                 </li>
                 <li>
@@ -107,17 +125,21 @@ export function Footer() {
               <p className={titleClass}>Le blog</p>
               <ul className="mt-2 grid grid-cols-2 gap-x-6 md:mt-4 md:grid-cols-1">
                 <li>
-                  <Link href="/blog" className={linkClass}>
+                  <Link href="/blog" prefetch={false} className={linkClass}>
                     Tous les articles
                   </Link>
                 </li>
                 <li>
-                  <Link href="/a-propos" className={linkClass}>
+                  <Link href="/a-propos" prefetch={false} className={linkClass}>
                     À propos et auteur
                   </Link>
                 </li>
                 <li>
-                  <Link href="/a-propos#contact" className={linkClass}>
+                  <Link
+                    href="/a-propos#contact"
+                    prefetch={false}
+                    className={linkClass}
+                  >
                     Contact
                   </Link>
                 </li>
@@ -137,7 +159,8 @@ export function Footer() {
             <li>
               <Link
                 href="/mentions-legales"
-                className="inline-flex min-h-11 items-center transition hover:text-brand-bright"
+                prefetch={false}
+                className="inline-flex min-h-11 items-center transition hover:text-text"
               >
                 Mentions légales
               </Link>
@@ -145,7 +168,8 @@ export function Footer() {
             <li>
               <Link
                 href="/politique-cookies"
-                className="inline-flex min-h-11 items-center transition hover:text-brand-bright"
+                prefetch={false}
+                className="inline-flex min-h-11 items-center transition hover:text-text"
               >
                 Politique cookies
               </Link>

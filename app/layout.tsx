@@ -1,5 +1,5 @@
 import type { Viewport } from "next";
-import { Inter, Sora } from "next/font/google";
+import { Instrument_Serif, Inter, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { AiReferralBeacon } from "@/components/AiReferralBeacon";
@@ -19,14 +19,23 @@ const inter = Inter({
   display: "swap",
 });
 
-const sora = Sora({
+const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-sora",
+  weight: ["500", "600", "700"],
+  variable: "--font-display-sans",
+  display: "swap",
+});
+
+const instrumentSerif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: ["400"],
+  style: ["normal", "italic"],
+  variable: "--font-editorial-serif",
   display: "swap",
 });
 
 export const viewport: Viewport = {
-  themeColor: "#06060a",
+  themeColor: "#09090b",
   colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
@@ -40,7 +49,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr" className={`${inter.variable} ${sora.variable} h-full`}>
+    <html
+      lang="fr"
+      className={`${inter.variable} ${plusJakarta.variable} ${instrumentSerif.variable} h-full`}
+    >
       <body className="min-h-full flex flex-col radial-glow antialiased">
         <SEOJsonLd
           data={[buildOrganizationJsonLd(), buildWebsiteJsonLd()]}

@@ -38,7 +38,7 @@ export function ReadingProgress() {
       className="fixed inset-x-0 top-0 z-[60] h-0.5 bg-transparent"
     >
       <div
-        className="h-full w-full origin-left bg-gradient-to-r from-brand to-accent-rose transition-transform duration-75 ease-out"
+        className="h-full w-full origin-left bg-brand-bright transition-transform duration-75 ease-out"
         style={{ transform: `scaleX(${progress})` }}
       />
     </div>
