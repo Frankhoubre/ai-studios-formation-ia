@@ -3,7 +3,24 @@
 import type { ReactNode } from "react";
 import { track } from "@vercel/analytics";
 
-export type CtaTarget = "formation" | "skool";
+export type CtaTarget = "formation" | "skool" | "imaginode" | "screenweaver";
+
+function withUtm(href: string, placement: string, slug?: string): string {
+  try {
+    const url = new URL(href);
+    if (!url.searchParams.has("utm_source")) {
+      url.searchParams.set("utm_source", "blog-aistudios");
+      url.searchParams.set("utm_medium", "cta");
+      url.searchParams.set("utm_campaign", placement);
+      if (slug) {
+        url.searchParams.set("utm_content", slug.slice(0, 80));
+      }
+    }
+    return url.toString();
+  } catch {
+    return href;
+  }
+}
 
 /**
  * Lien de CTA sortant. `rel="noopener"` sans `noreferrer` : le site d'arrivée
@@ -13,6 +30,7 @@ export type CtaTarget = "formation" | "skool";
 export function CtaLink({
   href,
   placement,
+  slug,
   target = "formation",
   className,
   children,
@@ -21,15 +39,17 @@ export function CtaLink({
   href: string;
   /** Emplacement dans la page : "article-end", "sticky", "header"… */
   placement: string;
+  slug?: string;
   target?: CtaTarget;
   className?: string;
   children: ReactNode;
   "aria-label"?: string;
   "data-button"?: boolean;
 }) {
+  const trackedHref = withUtm(href, placement, slug);
   return (
     <a
-      href={href}
+      href={trackedHref}
       target="_blank"
       rel="noopener"
       data-cta={placement}

@@ -9,6 +9,8 @@ import {
   FormationCta,
   FormationSidebarCard,
   SkoolNote,
+  StudioToolsStrip,
+  getCategoryCopy,
 } from "@/components/cta/FormationCta";
 import { StickyFormationBar } from "@/components/cta/StickyFormationBar";
 import { ReadingProgress } from "@/components/ReadingProgress";
@@ -84,10 +86,22 @@ export default async function ArticlePage({ params }: Props) {
     .slice(-6)
     .some((block) => block.type === "cta" && block.variant === "formation");
 
+  const hasStudioToolCta = article.content.some(
+    (block) =>
+      block.type === "cta" &&
+      (block.variant === "imaginode" || block.variant === "screenweaver"),
+  );
+  const showStudioTools =
+    !hasStudioToolCta &&
+    (article.category === "ia-video" ||
+      article.category === "ia-image" ||
+      article.category === "storytelling");
+  const categoryCopy = getCategoryCopy(article.category);
+
   return (
     <>
       <ReadingProgress />
-      <StickyFormationBar />
+      <StickyFormationBar slug={article.slug} subtitle={categoryCopy.stickySub} />
       <SEOJsonLd
         data={[
           breadcrumbLd,
@@ -108,21 +122,37 @@ export default async function ArticlePage({ params }: Props) {
         <div className="mt-8 grid gap-8 md:mt-10 lg:grid-cols-[minmax(0,240px)_minmax(0,1fr)] lg:gap-14">
           <aside className="lg:sticky lg:top-28 lg:self-start">
             <TableOfContents entries={toc} />
-            <FormationSidebarCard placement="article-sidebar" />
+            <FormationSidebarCard
+              placement="article-sidebar"
+              category={article.category}
+              slug={article.slug}
+            />
           </aside>
           <div className="min-w-0">
             <div className="mx-auto max-w-[860px]">
               <ArticleContent
                 blocks={article.content}
                 slug={article.slug}
+                category={article.category}
                 midCta={midCta}
               />
               {hasInlineFaq ? null : <ArticleFaq items={article.faq} />}
+              {showStudioTools ? (
+                <StudioToolsStrip
+                  slug={article.slug}
+                  category={article.category}
+                />
+              ) : null}
               {endsWithFormationCta ? (
-                <SkoolNote placement="article-end" />
+                <SkoolNote placement="article-end" slug={article.slug} />
               ) : (
                 <div className="mt-14">
-                  <FormationCta placement="article-end" signed />
+                  <FormationCta
+                    placement="article-end"
+                    category={article.category}
+                    slug={article.slug}
+                    signed
+                  />
                 </div>
               )}
               {category ? (

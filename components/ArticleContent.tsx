@@ -25,10 +25,12 @@ export function midArticleIndex(blocks: ArticleBlock[]): number {
 export function ArticleContent({
   blocks,
   slug,
+  category,
   midCta = false,
 }: {
   blocks: ArticleBlock[];
   slug: string;
+  category?: string;
   /** Glisse une note formation d'une ligne à mi-parcours. */
   midCta?: boolean;
 }) {
@@ -48,7 +50,7 @@ export function ArticleContent({
         if (i !== noteIndex) return node;
         return (
           <Fragment key={`mid-cta-${i}`}>
-            <FormationInlineNote placement="article-mid" />
+            <FormationInlineNote placement="article-mid" category={category} slug={slug} />
             {node}
           </Fragment>
         );

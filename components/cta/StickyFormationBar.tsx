@@ -11,7 +11,13 @@ const DISMISS_KEY = "ais-sticky-cta-dismissed";
  * qu'après un quart de l'article, se ferme d'un geste (mémorisé pour la
  * session) et s'efface dès que le bloc formation de fin d'article est visible.
  */
-export function StickyFormationBar() {
+export function StickyFormationBar({
+  slug,
+  subtitle = "De l’idée à la vidéo finale",
+}: {
+  slug?: string;
+  subtitle?: string;
+}) {
   const [visible, setVisible] = useState(false);
   const [dismissed, setDismissed] = useState(false);
 
@@ -90,11 +96,12 @@ export function StickyFormationBar() {
           <span className="block font-semibold text-text">
             Formation IA gratuite
           </span>
-          <span className="block truncate">De l’idée à la vidéo finale</span>
+          <span className="block truncate">{subtitle}</span>
         </p>
         <CtaLink
           href={FORMATION_FREE_URL}
           placement="article-sticky"
+          slug={slug}
           className="inline-flex min-h-10 shrink-0 items-center justify-center rounded-full bg-white px-4 text-sm font-semibold text-bg-primary transition hover:bg-zinc-200"
         >
           Y accéder
