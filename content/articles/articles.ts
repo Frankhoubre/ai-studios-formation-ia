@@ -266,6 +266,7 @@ import { videoRecrutementIa } from "@/content/articles/posts/video-recrutement-i
 import { adapterSceneClassiqueCourtMetrageIa } from "@/content/articles/posts/adapter-scene-classique-court-metrage-ia";
 import { recyclerContenuIaFormats } from "@/content/articles/posts/recycler-contenu-ia-formats";
 import { visuelsMarronniersIa } from "@/content/articles/posts/visuels-marronniers-ia";
+import { storytellingMarqueVideoIa } from "@/content/articles/posts/storytelling-marque-video-ia";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -542,4 +543,5 @@ export const articles: Article[] = [
   adapterSceneClassiqueCourtMetrageIa,
   recyclerContenuIaFormats,
   visuelsMarronniersIa,
+  storytellingMarqueVideoIa,
 ];
