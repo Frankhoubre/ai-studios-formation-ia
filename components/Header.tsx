@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { CtaLink } from "@/components/cta/CtaLink";
 import { categories } from "@/lib/categories";
 import {
+  FORMATIONS_CATALOGUE_URL,
   FORMATION_FREE_URL,
   MAIN_SITE_URL,
   SKOOL_COMMUNITY_URL,
@@ -188,6 +189,14 @@ export function Header() {
         >
           Communauté Skool
         </a>
+        <CtaLink
+          href={FORMATIONS_CATALOGUE_URL}
+          placement="mobile-menu"
+          target="catalogue"
+          className={`${mobileLinkBase} border-border-subtle bg-bg-secondary text-text-soft`}
+        >
+          Catalogue &amp; Packs IA
+        </CtaLink>
         <a
           href={FORMATION_FREE_URL}
           target="_blank"

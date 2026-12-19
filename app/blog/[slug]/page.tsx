@@ -121,12 +121,12 @@ export default async function ArticlePage({ params }: Props) {
 
         <div className="mt-8 grid gap-8 md:mt-10 lg:grid-cols-[minmax(0,240px)_minmax(0,1fr)] lg:gap-14">
           <aside className="lg:sticky lg:top-28 lg:self-start">
-            <TableOfContents entries={toc} />
             <FormationSidebarCard
               placement="article-sidebar"
               category={article.category}
               slug={article.slug}
             />
+            <TableOfContents entries={toc} />
           </aside>
           <div className="min-w-0">
             <div className="mx-auto max-w-[860px]">

@@ -2,6 +2,7 @@ import { CtaLink } from "@/components/cta/CtaLink";
 import { ctaHref } from "@/components/article/ArticleCta";
 import {
   AUTHOR_NAME,
+  FORMATIONS_CATALOGUE_URL,
   FORMATION_FREE_URL,
   SKOOL_COMMUNITY_URL,
 } from "@/lib/constants";
@@ -173,6 +174,18 @@ export function FormationCta({
             Voir la communauté Skool
           </CtaLink>
         </div>
+        <p className="mt-4 text-sm text-text-muted">
+          Tu cherches une formation ciblée ou un pack complet ?{" "}
+          <CtaLink
+            href={FORMATIONS_CATALOGUE_URL}
+            placement={placement}
+            slug={slug}
+            target="catalogue"
+            className="font-medium text-brand-bright underline decoration-white/25 underline-offset-[3px] transition hover:text-text"
+          >
+            Voir le catalogue &amp; packs
+          </CtaLink>
+        </p>
       </div>
     </section>
   );
@@ -238,7 +251,7 @@ export function FormationBand({ placement }: { placement: string }) {
   );
 }
 
-/** Carte étroite sous le sommaire, sur grand écran. */
+/** Carte étroite au-dessus du sommaire, sur grand écran. */
 export function FormationSidebarCard({
   placement,
   category,
@@ -252,7 +265,7 @@ export function FormationSidebarCard({
   return (
     <aside
       aria-label="Formation gratuite"
-      className="mt-4 hidden rounded-2xl border border-border-subtle bg-bg-secondary p-5 lg:block"
+      className="mb-5 hidden rounded-2xl border border-border-subtle bg-bg-secondary p-5 lg:block"
     >
       <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-bright">
         Formation
@@ -271,6 +284,17 @@ export function FormationSidebarCard({
       >
         Voir la formation
       </CtaLink>
+      <p className="mt-2.5 text-center">
+        <CtaLink
+          href={FORMATIONS_CATALOGUE_URL}
+          placement={placement}
+          slug={slug}
+          target="catalogue"
+          className="text-xs text-text-muted underline decoration-white/20 underline-offset-[3px] transition hover:text-text"
+        >
+          Catalogue &amp; packs →
+        </CtaLink>
+      </p>
     </aside>
   );
 }

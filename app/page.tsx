@@ -8,7 +8,11 @@ import { getAllArticles } from "@/lib/articles";
 import { categories } from "@/lib/categories";
 import { formatFrenchDate, formatFrenchTypography } from "@/lib/utils";
 import { CtaLink } from "@/components/cta/CtaLink";
-import { AUTHOR_NAME, FORMATION_FREE_URL } from "@/lib/constants";
+import {
+  AUTHOR_NAME,
+  FORMATIONS_CATALOGUE_URL,
+  FORMATION_FREE_URL,
+} from "@/lib/constants";
 import {
   buildArticleItemListJsonLd,
   buildBlogJsonLd,
@@ -174,6 +178,69 @@ export default function HomePage() {
                 </div>
               </article>
             ) : null}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b border-border-subtle bg-bg-primary py-10 md:py-12">
+        <div className="mx-auto max-w-6xl px-4 md:px-6">
+          <div className="grid gap-4 md:grid-cols-3">
+            <div className="flex flex-col rounded-2xl border border-border-subtle bg-bg-secondary p-5">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-bright">
+                Formation gratuite
+              </p>
+              <h2 className="font-display mt-2 text-lg font-semibold text-text">
+                La méthode complète en 3 vidéos
+              </h2>
+              <p className="mt-1.5 flex-1 text-sm leading-relaxed text-text-muted">
+                De l’idée écrite au storyboard puis au montage réel de Lost Garden.
+              </p>
+              <CtaLink
+                href={FORMATION_FREE_URL}
+                placement="home-offers"
+                className="mt-4 inline-flex min-h-10 items-center justify-center rounded-full bg-white px-4 py-2 text-sm font-semibold text-bg-primary transition hover:bg-zinc-200"
+              >
+                Accéder gratuitement
+              </CtaLink>
+            </div>
+            <div className="flex flex-col rounded-2xl border border-brand/35 bg-bg-secondary p-5">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-bright">
+                Catalogue &amp; packs
+              </p>
+              <h2 className="font-display mt-2 text-lg font-semibold text-text">
+                Studio Filmmaking IA
+              </h2>
+              <p className="mt-1.5 flex-1 text-sm leading-relaxed text-text-muted">
+                Formations à l’unité, Packs Cursus complets et Club Cinéma IA.
+              </p>
+              <CtaLink
+                href={FORMATIONS_CATALOGUE_URL}
+                placement="home-offers"
+                target="catalogue"
+                className="mt-4 inline-flex min-h-10 items-center justify-center rounded-full border border-border-strong bg-white/[0.06] px-4 py-2 text-sm font-semibold text-text transition hover:border-white/30 hover:bg-white/[0.12]"
+              >
+                Voir le catalogue →
+              </CtaLink>
+            </div>
+            <div className="flex flex-col rounded-2xl border border-border-subtle bg-bg-secondary p-5">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-brand-bright">
+                Outil du studio
+              </p>
+              <h2 className="font-display mt-2 text-lg font-semibold text-text">
+                Imaginode · Canvas IA
+              </h2>
+              <p className="mt-1.5 flex-1 text-sm leading-relaxed text-text-muted">
+                Comparez les modèles d’image, vidéo et voix sur un seul canvas à nodes.
+              </p>
+              <CtaLink
+                href="https://imaginode.ai/go/bl-home-a/aistudios-home"
+                placement="home-offers"
+                target="imaginode"
+                className="mt-4 inline-flex min-h-10 items-center justify-center rounded-full border border-border-strong bg-white/[0.06] px-4 py-2 text-sm font-semibold text-text transition hover:border-white/30 hover:bg-white/[0.12]"
+              >
+                Essayer Imaginode →
+              </CtaLink>
+            </div>
           </div>
         </div>
       </section>

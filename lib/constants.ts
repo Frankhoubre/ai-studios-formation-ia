@@ -6,6 +6,8 @@ export const DEFAULT_SOCIAL_IMAGE = "/images/og-default.jpg";
 export const ORG_LOGO = "/images/logo.png";
 export const FORMATION_FREE_URL =
   "https://frankhoubre.com/formation-ia-gratuite";
+export const FORMATIONS_CATALOGUE_URL =
+  "https://formations.frankhoubre.com/catalogue";
 /** Communauté privée AI Studios sur Skool */
 export const SKOOL_COMMUNITY_URL = "https://www.skool.com/ai-studios/about";
 export const MAIN_SITE_URL = "https://www.ai-studios.fr";

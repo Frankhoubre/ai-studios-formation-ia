@@ -3,7 +3,7 @@
 import type { ReactNode } from "react";
 import { track } from "@vercel/analytics";
 
-export type CtaTarget = "formation" | "skool" | "imaginode" | "screenweaver";
+export type CtaTarget = "formation" | "skool" | "imaginode" | "screenweaver" | "catalogue";
 
 function withUtm(href: string, placement: string, slug?: string): string {
   try {
