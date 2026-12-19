@@ -267,6 +267,8 @@ import { adapterSceneClassiqueCourtMetrageIa } from "@/content/articles/posts/ad
 import { recyclerContenuIaFormats } from "@/content/articles/posts/recycler-contenu-ia-formats";
 import { visuelsMarronniersIa } from "@/content/articles/posts/visuels-marronniers-ia";
 import { storytellingMarqueVideoIa } from "@/content/articles/posts/storytelling-marque-video-ia";
+import { bibleUniversFilmIaMethode } from "@/content/articles/posts/bible-univers-film-ia-methode";
+import { rattraperPlanIaMontageCoupes } from "@/content/articles/posts/rattraper-plan-ia-montage-coupes";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -544,4 +546,6 @@ export const articles: Article[] = [
   recyclerContenuIaFormats,
   visuelsMarronniersIa,
   storytellingMarqueVideoIa,
+  bibleUniversFilmIaMethode,
+  rattraperPlanIaMontageCoupes,
 ];
