@@ -269,6 +269,7 @@ import { visuelsMarronniersIa } from "@/content/articles/posts/visuels-marronnie
 import { storytellingMarqueVideoIa } from "@/content/articles/posts/storytelling-marque-video-ia";
 import { bibleUniversFilmIaMethode } from "@/content/articles/posts/bible-univers-film-ia-methode";
 import { rattraperPlanIaMontageCoupes } from "@/content/articles/posts/rattraper-plan-ia-montage-coupes";
+import { clonerVoixIaUsages } from "@/content/articles/posts/cloner-voix-ia-usages";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -548,4 +549,5 @@ export const articles: Article[] = [
   storytellingMarqueVideoIa,
   bibleUniversFilmIaMethode,
   rattraperPlanIaMontageCoupes,
+  clonerVoixIaUsages,
 ];
