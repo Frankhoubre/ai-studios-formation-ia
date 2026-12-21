@@ -270,6 +270,7 @@ import { storytellingMarqueVideoIa } from "@/content/articles/posts/storytelling
 import { bibleUniversFilmIaMethode } from "@/content/articles/posts/bible-univers-film-ia-methode";
 import { rattraperPlanIaMontageCoupes } from "@/content/articles/posts/rattraper-plan-ia-montage-coupes";
 import { clonerVoixIaUsages } from "@/content/articles/posts/cloner-voix-ia-usages";
+import { geminiCreateursGuide } from "@/content/articles/posts/gemini-createurs-guide";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -550,4 +551,5 @@ export const articles: Article[] = [
   bibleUniversFilmIaMethode,
   rattraperPlanIaMontageCoupes,
   clonerVoixIaUsages,
+  geminiCreateursGuide,
 ];
