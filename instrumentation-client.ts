@@ -1,4 +1,5 @@
 import * as Sentry from "@sentry/nextjs";
+import { NOISE_PATTERNS, isNoiseEvent } from "./lib/sentry-noise";
 
 Sentry.init({
   dsn: "https://fe7d80a2b48fae0fedb5828614e8ef88@o4511874293694464.ingest.de.sentry.io/4512612412686416",
@@ -9,6 +10,9 @@ Sentry.init({
   // Vie privée (RGPD) : ni IP ni identité des visiteurs, ni cookies, ni corps
   // de requêtes (formulaires, e-mails).
   dataCollection: { userInfo: false, cookies: false, httpBodies: [] },
+  // Bruit tiers (extensions, robots) : voir lib/sentry-noise.ts.
+  ignoreErrors: NOISE_PATTERNS,
+  beforeSend: (event) => (isNoiseEvent(event) ? null : event),
 });
 
 export const onRouterTransitionStart = Sentry.captureRouterTransitionStart;
