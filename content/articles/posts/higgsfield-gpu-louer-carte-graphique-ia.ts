@@ -25,6 +25,7 @@ export const higgsfieldGpuLouerCarteGraphiqueIa: Article = {
     "Un jeune créateur en sweat à capuche travaille le soir sur un ordinateur portable dans un petit appartement, une barre de rendu 3D à l'écran, tandis qu'une baie de serveurs aux cartes graphiques lumineuses semble flotter devant la fenêtre sur la ville",
   keywords: ["higgsfield gpu", "louer gpu ia", "gpu cloud lora", "rendu blender cloud", "carte graphique ia cloud"],
   relatedSlugs: ["lora-entrainer-style-visage", "comfyui-workflow-nodal-debutant", "higgsfield-guide"],
+  affiliate: true,
   faq: [
     {
       question: "Qu'est-ce que Higgsfield GPU ?",
@@ -150,7 +151,7 @@ export const higgsfieldGpuLouerCarteGraphiqueIa: Article = {
     { type: "h2", id: "avis", text: "Mon avis" },
     {
       type: "p",
-      text: "C'est une bonne idée pour un public précis : les créateurs qui ont une LoRA ou un projet 3D et pas la machine qui va avec. Pour tous les autres, un générateur classique reste plus simple et plus prévisible côté budget. Si tu essaies, fais-le sur une tâche courte et chronométrée, et regarde la facture avant de lancer un rendu de nuit. Je n'ai pas encore testé le service.",
+      text: "C'est une bonne idée pour un public précis : les créateurs qui ont une LoRA ou un projet 3D et pas la machine qui va avec. Pour tous les autres, un générateur classique reste plus simple et plus prévisible côté budget. Si tu essaies [Higgsfield](https://higgsfield.ai/?fpr=frank70) (lien affilié), fais-le sur une tâche courte et chronométrée, et regarde la facture avant de lancer un rendu de nuit. Je n'ai pas encore testé le service.",
     },
     {
       type: "cta",

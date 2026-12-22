@@ -28,6 +28,7 @@ export const higgsfieldGuide: Article = {
     "meilleurs-outils-ia-video",
     "combien-coute-ia-creative-mois",
   ],
+  affiliate: true,
   faq: [
     {
       question: "Combien coûte Higgsfield par mois ?",
@@ -67,7 +68,7 @@ export const higgsfieldGuide: Article = {
     },
     {
       type: "p",
-      text: "On la fait ici. Tous les chiffres viennent de la grille officielle de higgsfield.ai relevée le 4 octobre 2026, plus quelques multiplications que tu peux refaire sur un coin de table.",
+      text: "On la fait ici. Tous les chiffres viennent de la grille officielle de [Higgsfield](https://higgsfield.ai/?fpr=frank70) (lien affilié) relevée le 4 octobre 2026, plus quelques multiplications que tu peux refaire sur un coin de table.",
     },
     {
       type: "p",
@@ -346,6 +347,10 @@ export const higgsfieldGuide: Article = {
     {
       type: "p",
       text: "**Mise à jour du 8 décembre 2026** : selon Bloomberg, Higgsfield prépare une levée de fonds sur une valorisation d'environ 15 milliards de dollars. Les chiffres et ce que ça change pour toi sont dans [mon article sur la valorisation de Higgsfield](/blog/higgsfield-valorisation-15-milliards-video-ia).",
+    },
+    {
+      type: "p",
+      text: "Et si ton projet est un court métrage ou une série écrite plutôt qu'une suite de plans isolés, regarde [ScreenWeaver](https://www.screenweaver.ai/fr) (je suis cofondateur) : l'écriture de scénario est gratuite, et le découpage, le storyboard et la vidéo restent liés dans le même projet.",
     },
     { type: "h2", id: "faq", text: "Questions fréquentes" },
     {

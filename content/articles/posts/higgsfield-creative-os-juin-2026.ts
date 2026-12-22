@@ -28,6 +28,7 @@ export const higgsfieldCreativeOsJuin2026: Article = {
     "runway-seedance-2-fast-aleph-2",
     "kling-ai-videos-cinematiques",
   ],
+  affiliate: true,
   faq: [
     {
       question: "C'est quoi un Creative OS ?",
@@ -125,7 +126,7 @@ export const higgsfieldCreativeOsJuin2026: Article = {
     },
     {
       type: "p",
-      text: "Pour les détails exacts, les studios disponibles et les tarifs, réfère-toi à la source officielle [Higgsfield](https://higgsfield.ai/). L'offre bouge vite, vérifie ce qui est inclus avant de t'engager.",
+      text: "Pour les détails exacts, les studios disponibles et les tarifs, réfère-toi à [Higgsfield](https://higgsfield.ai/?fpr=frank70) (lien affilié). L'offre bouge vite, vérifie ce qui est inclus avant de t'engager.",
     },
     {
       type: "h2",

@@ -83,7 +83,7 @@ export const meilleuresPlateformesIaToutEnUn: Article = {
         "Prix d'appel du premier mois très éloignés du prix réel",
       ],
       verdict: "Pour apprendre, prends une plateforme qui t'oblige à voir les étapes (Krea Nodes, Magnific Spaces ou Imaginode) plutôt qu'une machine à effets. Pour produire vite des formats sociaux, Higgsfield ou Dreamina vont plus loin plus vite.",
-      lien: { label: "Voir Higgsfield", href: "https://goto.higgsfield.ai/YRxK5O", sponsored: true },
+      lien: { label: "Voir Higgsfield", href: "https://higgsfield.ai/?fpr=frank70", sponsored: true },
     },
     { type: "h2", id: "definition", text: "Une plateforme IA tout-en-un, concrètement, c'est quoi ?" },
     {
@@ -139,7 +139,7 @@ export const meilleuresPlateformesIaToutEnUn: Article = {
     },
     {
       type: "p",
-      text: "Côté avis, Trustpilot relevé le 17 octobre (4,0 sur un peu plus de 5 000 avis) mêle beaucoup d'enthousiasme et une forte part d'une étoile, centrée sur les renouvellements facturés et l'illimité qu'il faut activer à chaque génération. L'interface pousse aussi beaucoup de promotions. Pour apprendre le langage du cinéma, les effets en un clic t'apprennent peu : tu choisis un preset, tu ne construis rien. Lien vers [Higgsfield](https://goto.higgsfield.ai/YRxK5O), affilié.",
+      text: "Côté avis, Trustpilot relevé le 17 octobre (4,0 sur un peu plus de 5 000 avis) mêle beaucoup d'enthousiasme et une forte part d'une étoile, centrée sur les renouvellements facturés et l'illimité qu'il faut activer à chaque génération. L'interface pousse aussi beaucoup de promotions. Pour apprendre le langage du cinéma, les effets en un clic t'apprennent peu : tu choisis un preset, tu ne construis rien. Lien vers [Higgsfield](https://higgsfield.ai/?fpr=frank70), affilié.",
     },
     { type: "h2", id: "dreamina", text: "Dreamina : Seedance au prix d'appel le plus bas" },
     {
@@ -300,6 +300,10 @@ export const meilleuresPlateformesIaToutEnUn: Article = {
       capturedAt: CAPTURE,
       width: 1440,
       height: 900,
+    },
+    {
+      type: "p",
+      text: "Et si ton objectif dépasse le test de modèles pour aller vers un court métrage ou une série complète, regarde [ScreenWeaver](https://www.screenweaver.ai/fr) (je précise par transparence que j'en suis cofondateur) : l'écriture de scénario est gratuite, puis le découpage, le storyboard et la vidéo restent reliés dans le même projet.",
     },
     { type: "h2", id: "choisir", text: "Laquelle choisir selon ce que tu veux apprendre" },
     {

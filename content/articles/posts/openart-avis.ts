@@ -292,6 +292,10 @@ export const openartAvis: Article = {
       title: "Vois chaque étape de ta vidéo sur un canvas",
       text: "Relie texte, image, vidéo et voix, choisis le modèle à chaque étape et vois le prix en crédits avant de lancer.",
     },
+    {
+      type: "p",
+      text: "Et si ton projet est un court métrage ou une série écrite plutôt qu'une suite de clips, [ScreenWeaver](https://www.screenweaver.ai/fr) (je suis cofondateur) part du scénario gratuit pour relier le découpage, le storyboard et la génération vidéo dans un seul projet.",
+    },
 
     {
       type: "methodology",

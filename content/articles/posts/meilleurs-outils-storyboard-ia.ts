@@ -28,6 +28,7 @@ export const meilleursOutilsStoryboardIa: Article = {
     "ltx studio storyboard",
   ],
   relatedSlugs: ["creer-storyboard-ia", "animatique-ia-methode", "screenweaver-scenario-storyboard-ia"],
+  affiliate: true,
   faq: [
     {
       question: "Quel est le meilleur outil de storyboard IA en 2026 ?",
@@ -249,7 +250,7 @@ export const meilleursOutilsStoryboardIa: Article = {
     },
     {
       type: "p",
-      text: "L'offre Starter coûte 19 € par mois pour 270 crédits, affichée depuis la France, et le coût exact s'affiche sur le bouton avant chaque génération. Higgsfield traîne aussi des [plaintes publiques sur Trustpilot](https://www.trustpilot.com/review/higgsfield.ai) au sujet de la facturation et des résiliations : lis la politique de remboursement avant de t'abonner. J'en parle en détail dans [mon guide Higgsfield](/blog/higgsfield-guide).",
+      text: "L'offre Starter coûte 19 € par mois pour 270 crédits, affichée depuis la France, et le coût exact s'affiche sur le bouton avant chaque génération. Higgsfield traîne aussi des [plaintes publiques sur Trustpilot](https://www.trustpilot.com/review/higgsfield.ai) au sujet de la facturation et des résiliations : lis la politique de remboursement avant de t'abonner. J'en parle en détail dans [mon guide Higgsfield](/blog/higgsfield-guide) (lien d'accès : [essayer Higgsfield](https://higgsfield.ai/?fpr=frank70), affilié).",
     },
 
     { type: "h2", id: "storyboardhero", text: "5. StoryboardHero : petit prix et dessinateurs humains" },

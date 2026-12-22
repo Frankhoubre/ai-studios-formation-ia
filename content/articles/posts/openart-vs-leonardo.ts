@@ -352,6 +352,10 @@ export const openartVsLeonardo: Article = {
       text: "Branche le même prompt sur plusieurs modèles d'image et vois le coût de chaque essai avant de lancer.",
     },
     {
+      type: "p",
+      text: "Pour un projet narratif complet (scénario, découpage, storyboard et plans vidéo liés), je construis aussi [ScreenWeaver](https://www.screenweaver.ai/fr) : l'écriture de scénario y est gratuite, et tu gardes toute la chaîne au même endroit.",
+    },
+    {
       type: "methodology",
       date: CAPTURE,
       text: [

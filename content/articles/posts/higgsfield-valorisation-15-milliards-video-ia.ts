@@ -26,6 +26,7 @@ export const higgsfieldValorisation15MilliardsVideoIa: Article = {
     "Un studio de créateur en plein jour : un smartphone sur une nacelle verticale filme un petit objet posé sur un plateau tournant, devant trois écrans qui affichent des images vidéo générées par IA et une timeline de montage",
   keywords: ["higgsfield valorisation", "higgsfield levée de fonds", "higgsfield 15 milliards", "outil vidéo ia", "higgsfield créateurs"],
   relatedSlugs: ["higgsfield-guide", "combien-coute-ia-creative-mois", "higgsfield-gpu-louer-carte-graphique-ia"],
+  affiliate: true,
   faq: [
     {
       question: "Combien vaut Higgsfield ?",
@@ -117,7 +118,7 @@ export const higgsfieldValorisation15MilliardsVideoIa: Article = {
     },
     {
       type: "p",
-      text: "Higgsfield ne fabrique pas tous ses modèles. Sa force, c'est de réunir les meilleurs modèles vidéo du moment au même endroit, avec des outils autour. Le 8 décembre, sa page d'accueil met en avant **Happy Wan**, le nouveau modèle vidéo d'Alibaba, avec une remise de lancement, à côté de Seedance 2.5 et de ses propres outils de montage. Si tu veux comprendre ce que coûte vraiment une génération, mon guide sur [le vrai prix des crédits Higgsfield](/blog/higgsfield-guide) fait le calcul.",
+      text: "Higgsfield ne fabrique pas tous ses modèles. Sa force, c'est de réunir les meilleurs modèles vidéo du moment au même endroit, avec des outils autour. Le 8 décembre, sa page d'accueil met en avant **Happy Wan**, le nouveau modèle vidéo d'Alibaba, avec une remise de lancement, à côté de Seedance 2.5 et de ses propres outils de montage. Si tu veux comprendre ce que coûte vraiment une génération, mon guide sur [le vrai prix des crédits Higgsfield](/blog/higgsfield-guide) fait le calcul (ou tu peux voir directement [Higgsfield](https://higgsfield.ai/?fpr=frank70), lien affilié).",
     },
     { type: "h2", id: "pour-toi", text: "Ce que ça change pour toi" },
     {
