@@ -13,6 +13,8 @@ import {
   getCategoryCopy,
 } from "@/components/cta/FormationCta";
 import { StickyFormationBar } from "@/components/cta/StickyFormationBar";
+import { ContextualOfferFloat, ContextualOfferSidebarCard } from "@/components/article/ContextualOffer";
+import { resolveContextualOffer } from "@/lib/contextual-offer";
 import { ReadingProgress } from "@/components/ReadingProgress";
 import { RelatedArticles } from "@/components/RelatedArticles";
 import { SEOJsonLd } from "@/components/SEOJsonLd";
@@ -97,11 +99,19 @@ export default async function ArticlePage({ params }: Props) {
       article.category === "ia-image" ||
       article.category === "storytelling");
   const categoryCopy = getCategoryCopy(article.category);
+  const contextualOffer = resolveContextualOffer({
+    slug: article.slug,
+    blocks: article.content,
+  });
 
   return (
     <>
       <ReadingProgress />
-      <StickyFormationBar slug={article.slug} subtitle={categoryCopy.stickySub} />
+      {contextualOffer ? (
+        <ContextualOfferFloat offer={contextualOffer} />
+      ) : (
+        <StickyFormationBar slug={article.slug} subtitle={categoryCopy.stickySub} />
+      )}
       <SEOJsonLd
         data={[
           breadcrumbLd,
@@ -121,11 +131,15 @@ export default async function ArticlePage({ params }: Props) {
 
         <div className="mt-8 grid gap-8 md:mt-10 lg:grid-cols-[minmax(0,240px)_minmax(0,1fr)] lg:gap-14">
           <aside className="lg:sticky lg:top-28 lg:self-start">
-            <FormationSidebarCard
-              placement="article-sidebar"
-              category={article.category}
-              slug={article.slug}
-            />
+            {contextualOffer ? (
+              <ContextualOfferSidebarCard offer={contextualOffer} />
+            ) : (
+              <FormationSidebarCard
+                placement="article-sidebar"
+                category={article.category}
+                slug={article.slug}
+              />
+            )}
             <TableOfContents entries={toc} />
           </aside>
           <div className="min-w-0">
