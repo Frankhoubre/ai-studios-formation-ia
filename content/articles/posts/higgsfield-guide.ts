@@ -95,7 +95,7 @@ export const higgsfieldGuide: Article = {
     },
     {
       type: "p",
-      text: "Cette double nature explique pourquoi l'outil est difficile à comparer à un générateur classique. Pour situer les moteurs eux-mêmes face au reste du marché, [notre panorama des outils IA vidéo](/blog/meilleurs-outils-ia-video) reste un meilleur point de départ que la page de vente d'un revendeur.",
+      text: "Pour situer les moteurs eux-mêmes face au reste du marché, [notre panorama des outils IA vidéo](/blog/meilleurs-outils-ia-video) reste un meilleur point de départ, et tu peux aussi lire nos deux duels à jour : [Higgsfield vs Krea](/blog/higgsfield-vs-krea) et [Higgsfield vs Luma](/blog/higgsfield-vs-luma).",
     },
     {
       type: "h3",

@@ -115,7 +115,7 @@ export const lumaRay32ControleVideoIa: Article = {
     },
     {
       type: "p",
-      text: "Pour situer Ray3.2 face aux autres modèles avant de choisir ton outil principal, appuie-toi sur [notre comparatif des meilleurs outils IA vidéo](/blog/meilleurs-outils-ia-video), et sur [notre tour d'horizon des alternatives comme Pika et Luma](/blog/pika-luma-alternatives-video-ia).",
+      text: "Pour situer Ray3.2 face aux autres modèles avant de choisir ton outil principal, appuie-toi sur [notre comparatif des meilleurs outils IA vidéo](/blog/meilleurs-outils-ia-video), sur [notre duel Higgsfield vs Luma](/blog/higgsfield-vs-luma), et sur [notre tour d'horizon des alternatives comme Pika et Luma](/blog/pika-luma-alternatives-video-ia).",
     },
     {
       type: "p",

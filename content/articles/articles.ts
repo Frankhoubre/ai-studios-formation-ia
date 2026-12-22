@@ -2,6 +2,8 @@ import type { Article } from "@/lib/types/article";
 import fs from "node:fs";
 import path from "node:path";
 import { formationIaVideo } from "@/content/articles/posts/formation-ia-video";
+import { higgsfieldVsKrea } from "@/content/articles/posts/higgsfield-vs-krea";
+import { higgsfieldVsLuma } from "@/content/articles/posts/higgsfield-vs-luma";
 import { promptImageIaCinema } from "@/content/articles/posts/prompt-image-ia-cinema";
 import { videosIaJoliesMaisVides } from "@/content/articles/posts/videos-ia-jolies-mais-vides";
 import { creerStoryboardIa } from "@/content/articles/posts/creer-storyboard-ia";
@@ -442,6 +444,8 @@ export const articles: Article[] = [
   afficheFilmIa,
   grokImagineGuide,
   higgsfieldGuide,
+  higgsfieldVsKrea,
+  higgsfieldVsLuma,
   udioVsSuno,
   bruitagesSoundDesignIa,
   montageAutomatiqueIa,

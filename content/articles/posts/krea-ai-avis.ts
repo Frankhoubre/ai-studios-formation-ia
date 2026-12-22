@@ -102,7 +102,7 @@ export const kreaAiAvis: Article = {
     },
     {
       type: "p",
-      text: "J'avais présenté [le temps réel et l'upscale de Krea](/blog/krea-ai-temps-reel-upscale) en juillet, côté méthode. Ici, je te donne mon avis d'octobre 2026 : ce que l'outil apprend vraiment, ce que coûte chaque offre et ce que le gratuit a perdu. Si tu hésites entre plusieurs plateformes, mon [classement des plateformes IA tout-en-un](/blog/meilleures-plateformes-ia-tout-en-un) place Krea face à Higgsfield, Dreamina, Magnific, OpenArt et Imaginode.",
+      text: "J'avais présenté [le temps réel et l'upscale de Krea](/blog/krea-ai-temps-reel-upscale) en juillet, côté méthode. Ici, je te donne mon avis d'octobre 2026 : ce que l'outil apprend vraiment, ce que coûte chaque offre et ce que le gratuit a perdu. Si tu hésites entre plusieurs plateformes, mon [classement des plateformes IA tout-en-un](/blog/meilleures-plateformes-ia-tout-en-un) place Krea face à Higgsfield, Dreamina, Magnific, OpenArt et Imaginode, et mon duel [Higgsfield vs Krea](/blog/higgsfield-vs-krea) compare les grilles de décembre 2026.",
     },
 
     { type: "h2", id: "temps-reel", text: "Le temps réel change-t-il la façon d'apprendre ?" },

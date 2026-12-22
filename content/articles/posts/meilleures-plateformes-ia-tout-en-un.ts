@@ -342,7 +342,7 @@ export const meilleuresPlateformesIaToutEnUn: Article = {
     { type: "h3", id: "piege-illimite", text: "L'illimité sous conditions" },
     {
       type: "p",
-      text: "Les offres « illimitées » de Higgsfield sont temporaires (7 jours sur certains modèles), à activer à chaque génération et réservées au site. Celles de Magnific passent en file d'attente une par une après une part prioritaire. Celles de Krea portent sur ses modèles maison en mode lent. Lis la condition avant de compter dessus.",
+      text: "Les offres « illimitées » de Higgsfield sont temporaires (7 jours sur certains modèles), à activer à chaque génération et réservées au site. Celles de Magnific passent en file d'attente une par une après une part prioritaire. Celles de Krea portent sur ses modèles maison en mode lent. Lis la condition avant de compter dessus. Pour creuser deux face-à-face avec les tarifs de décembre 2026, vois [Higgsfield vs Krea](/blog/higgsfield-vs-krea) et [Higgsfield vs Luma](/blog/higgsfield-vs-luma).",
     },
     {
       type: "cta",
