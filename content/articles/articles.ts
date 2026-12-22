@@ -271,6 +271,7 @@ import { bibleUniversFilmIaMethode } from "@/content/articles/posts/bible-univer
 import { rattraperPlanIaMontageCoupes } from "@/content/articles/posts/rattraper-plan-ia-montage-coupes";
 import { clonerVoixIaUsages } from "@/content/articles/posts/cloner-voix-ia-usages";
 import { geminiCreateursGuide } from "@/content/articles/posts/gemini-createurs-guide";
+import { chatgptAssistantProduction } from "@/content/articles/posts/chatgpt-assistant-production";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -552,4 +553,5 @@ export const articles: Article[] = [
   rattraperPlanIaMontageCoupes,
   clonerVoixIaUsages,
   geminiCreateursGuide,
+  chatgptAssistantProduction,
 ];
