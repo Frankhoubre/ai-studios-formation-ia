@@ -181,7 +181,7 @@ export const higgsfieldVsKrea: Article = {
     {
       type: "cta",
       variant: "screenweaver",
-      destination: "storyboard",
+      destination: "fr",
       title: "Passe du plan isolé à un film structuré",
       text: "Écris ton scénario gratuitement, valide le storyboard plan par plan et connecte tes crédits Higgsfield si tu as déjà un abonnement.",
     },

@@ -162,7 +162,7 @@ export const higgsfieldVsLuma: Article = {
     {
       type: "cta",
       variant: "screenweaver",
-      destination: "storyboard",
+      destination: "fr",
       title: "Garde ton scénario comme source de vérité",
       text: "Prépare ton découpage et ton storyboard gratuitement avant de dépenser un seul crédit vidéo sur Higgsfield ou ScreenWeaver.",
     },

@@ -275,6 +275,7 @@ import { clonerVoixIaUsages } from "@/content/articles/posts/cloner-voix-ia-usag
 import { geminiCreateursGuide } from "@/content/articles/posts/gemini-createurs-guide";
 import { chatgptAssistantProduction } from "@/content/articles/posts/chatgpt-assistant-production";
 import { showreelVideoIa } from "@/content/articles/posts/showreel-video-ia";
+import { combienFacturerVideoIa } from "@/content/articles/posts/combien-facturer-video-ia";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -560,4 +561,5 @@ export const articles: Article[] = [
   geminiCreateursGuide,
   chatgptAssistantProduction,
   showreelVideoIa,
+  combienFacturerVideoIa,
 ];
