@@ -276,6 +276,7 @@ import { geminiCreateursGuide } from "@/content/articles/posts/gemini-createurs-
 import { chatgptAssistantProduction } from "@/content/articles/posts/chatgpt-assistant-production";
 import { showreelVideoIa } from "@/content/articles/posts/showreel-video-ia";
 import { combienFacturerVideoIa } from "@/content/articles/posts/combien-facturer-video-ia";
+import { tendancesVideoIa2027 } from "@/content/articles/posts/tendances-video-ia-2027";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -562,4 +563,5 @@ export const articles: Article[] = [
   chatgptAssistantProduction,
   showreelVideoIa,
   combienFacturerVideoIa,
+  tendancesVideoIa2027,
 ];
