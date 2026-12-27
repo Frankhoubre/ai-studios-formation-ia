@@ -278,6 +278,7 @@ import { showreelVideoIa } from "@/content/articles/posts/showreel-video-ia";
 import { combienFacturerVideoIa } from "@/content/articles/posts/combien-facturer-video-ia";
 import { tendancesVideoIa2027 } from "@/content/articles/posts/tendances-video-ia-2027";
 import { nanoBanana2Guide } from "@/content/articles/posts/nano-banana-2-guide";
+import { adobeFireflyVideoGuide } from "@/content/articles/posts/adobe-firefly-video-guide";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -566,4 +567,5 @@ export const articles: Article[] = [
   combienFacturerVideoIa,
   tendancesVideoIa2027,
   nanoBanana2Guide,
+  adobeFireflyVideoGuide,
 ];
