@@ -9,8 +9,15 @@ import type { ErrorEvent } from "@sentry/nextjs";
 // Tab not found. » sur Safari iOS. C'est l'API runtime des extensions Safari
 // (WebExtensions) : une extension installée chez le visiteur parle à un
 // onglet qui n'existe plus. Le blog n'appelle jamais runtime.sendMessage.
+//
+// AI-STUDIOS-BLOG-2 (27/12/2026) : « Cannot read properties of undefined
+// (reading 'M_ID') » sur Edge Windows, rejet de promesse non géré dont toute
+// la pile vient de app:///executors/200.js. Ce fichier n'est pas un bundle du
+// blog (Next sert ses chunks sous /_next/static/), et M_ID n'existe nulle part
+// dans le code : c'est un script injecté par une extension ou un outil tiers.
 export const NOISE_PATTERNS: RegExp[] = [
   /^(?:Error: )?Invalid call to runtime\.sendMessage\(\)\. Tab not found\.?$/,
+  /^(?:TypeError: )?Cannot read properties of undefined \(reading 'M_ID'\)$/,
 ];
 
 export function isNoiseMessage(message: string | undefined | null): boolean {
