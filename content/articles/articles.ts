@@ -279,6 +279,7 @@ import { combienFacturerVideoIa } from "@/content/articles/posts/combien-facture
 import { tendancesVideoIa2027 } from "@/content/articles/posts/tendances-video-ia-2027";
 import { nanoBanana2Guide } from "@/content/articles/posts/nano-banana-2-guide";
 import { adobeFireflyVideoGuide } from "@/content/articles/posts/adobe-firefly-video-guide";
+import { videoIaEducationEnseignants } from "@/content/articles/posts/video-ia-education-enseignants";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -568,4 +569,5 @@ export const articles: Article[] = [
   tendancesVideoIa2027,
   nanoBanana2Guide,
   adobeFireflyVideoGuide,
+  videoIaEducationEnseignants,
 ];
