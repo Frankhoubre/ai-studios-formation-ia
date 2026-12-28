@@ -9,6 +9,10 @@ import { higgsfieldVsHailuoMinimax } from "@/content/articles/posts/higgsfield-v
 import { dzineVsKreaImageIa } from "@/content/articles/posts/dzine-vs-krea-image-ia";
 import { elevenlabsVsSunoAudioIa } from "@/content/articles/posts/elevenlabs-vs-suno-audio-ia";
 import { nanoBanana3GuideComplet } from "@/content/articles/posts/nano-banana-3-guide-complet";
+import { higgsfieldVsRunway } from "@/content/articles/posts/higgsfield-vs-runway";
+import { higgsfieldVsOpenart } from "@/content/articles/posts/higgsfield-vs-openart";
+import { higgsfieldVsFlora } from "@/content/articles/posts/higgsfield-vs-flora";
+import { creerCourtMetrageIa2027 } from "@/content/articles/posts/creer-court-metrage-ia-2027";
 import { promptImageIaCinema } from "@/content/articles/posts/prompt-image-ia-cinema";
 import { videosIaJoliesMaisVides } from "@/content/articles/posts/videos-ia-jolies-mais-vides";
 import { creerStoryboardIa } from "@/content/articles/posts/creer-storyboard-ia";
@@ -462,6 +466,10 @@ export const articles: Article[] = [
   dzineVsKreaImageIa,
   elevenlabsVsSunoAudioIa,
   nanoBanana3GuideComplet,
+  higgsfieldVsRunway,
+  higgsfieldVsOpenart,
+  higgsfieldVsFlora,
+  creerCourtMetrageIa2027,
   udioVsSuno,
   bruitagesSoundDesignIa,
   montageAutomatiqueIa,
