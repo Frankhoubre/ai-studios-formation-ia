@@ -6,6 +6,9 @@ import { higgsfieldVsKrea } from "@/content/articles/posts/higgsfield-vs-krea";
 import { higgsfieldVsLuma } from "@/content/articles/posts/higgsfield-vs-luma";
 import { higgsfieldVsPika } from "@/content/articles/posts/higgsfield-vs-pika";
 import { higgsfieldVsHailuoMinimax } from "@/content/articles/posts/higgsfield-vs-hailuo-minimax";
+import { dzineVsKreaImageIa } from "@/content/articles/posts/dzine-vs-krea-image-ia";
+import { elevenlabsVsSunoAudioIa } from "@/content/articles/posts/elevenlabs-vs-suno-audio-ia";
+import { nanoBanana3GuideComplet } from "@/content/articles/posts/nano-banana-3-guide-complet";
 import { promptImageIaCinema } from "@/content/articles/posts/prompt-image-ia-cinema";
 import { videosIaJoliesMaisVides } from "@/content/articles/posts/videos-ia-jolies-mais-vides";
 import { creerStoryboardIa } from "@/content/articles/posts/creer-storyboard-ia";
@@ -456,6 +459,9 @@ export const articles: Article[] = [
   higgsfieldVsLuma,
   higgsfieldVsPika,
   higgsfieldVsHailuoMinimax,
+  dzineVsKreaImageIa,
+  elevenlabsVsSunoAudioIa,
+  nanoBanana3GuideComplet,
   udioVsSuno,
   bruitagesSoundDesignIa,
   montageAutomatiqueIa,

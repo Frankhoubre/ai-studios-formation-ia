@@ -15,9 +15,9 @@ Objectif : clôturer la fin du plan 90 jours (`seo-90-day-plan.md`, J88 à J106)
 | 2027-01-06 | `higgsfield-vs-pika` | Débuter la vidéo IA : studio multi-modèles vs effets rapides Pika | Higgsfield (`?fpr=frank70`) + ScreenWeaver (`ContextualOffer`) |
 | 2027-01-13 | `higgsfield-vs-hailuo-minimax` | Choisir un seul abonnement vidéo IA (arbitrage crédits et budget) | Higgsfield (`?fpr=frank70`) + ScreenWeaver (`ContextualOffer`) |
 
-## Vague 2 (prévue : semaines 4 à 6)
-| Semaine | Comparatif / outil | Clôture plan 90 jours |
-|---|---|---|
-| 2027-01-19 | `dzine-vs-krea-image-ia` (Dzine affilié) | `bilan-2026-video-ia` (J106) + `showreel-video-ia` (J88) |
-| 2027-01-26 | `elevenlabs-vs-suno-audio-ia` (ElevenLabs affilié) | `adobe-firefly-video-guide` (J92) + `video-ia-verticale-format` (J104) |
-| 2027-02-02 | `nano-banana-3-guide-complet` (remplace J91 Nano Banana 2) | `combien-facturer-video-ia` (J89) + `combien-coute-video-ia` (J105) |
+## Vague 2 (planifiée en ISR date-gating)
+| Date | Slug (`content/articles/posts/`) | Angle pédagogique | Monétisation & ponts |
+|---|---|---|---|
+| 2027-01-20 | `dzine-vs-krea-image-ia` | Choisir un studio image IA (Creative Canvas & Chain of Title vs Krea Nodes & upscale 22K) | Dzine (`?via=frank-houbre`) + ScreenWeaver (`fr`) |
+| 2027-01-27 | `elevenlabs-vs-suno-audio-ia` | Choisir son outil audio IA (voix off, doublage, SFX vs chansons v6.1 & Suno Studio) | ElevenLabs (`try.elevenlabs.io/4zj8lv8ns556`) + ScreenWeaver (`fr`) |
+| 2027-02-03 | `nano-banana-3-guide-complet` | Guide pratique Nano Banana 3 (retouche pixel, hex, calques, PNG transparent, SVG, SynthID) | Sans affiliation + ScreenWeaver (`script`) |
