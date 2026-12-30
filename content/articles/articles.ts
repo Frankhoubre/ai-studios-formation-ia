@@ -290,6 +290,7 @@ import { nanoBanana2Guide } from "@/content/articles/posts/nano-banana-2-guide";
 import { adobeFireflyVideoGuide } from "@/content/articles/posts/adobe-firefly-video-guide";
 import { videoIaEducationEnseignants } from "@/content/articles/posts/video-ia-education-enseignants";
 import { motionDesignIa } from "@/content/articles/posts/motion-design-ia";
+import { videoExplicativeIa } from "@/content/articles/posts/video-explicative-ia";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -590,4 +591,5 @@ export const articles: Article[] = [
   adobeFireflyVideoGuide,
   videoIaEducationEnseignants,
   motionDesignIa,
+  videoExplicativeIa,
 ];
