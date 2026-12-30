@@ -10,9 +10,19 @@ const nextConfig: NextConfig = {
   turbopack: { root: projectRoot },
   poweredByHeader: false,
   images: {
-    /** Sert de l'AVIF/WebP redimensionne aux navigateurs compatibles. */
-    formats: ["image/avif", "image/webp"],
+    /** Sert du WebP redimensionne (pas d'AVIF qui double les transformations et le cache). */
+    formats: ["image/webp"],
     minimumCacheTTL: 2592000,
+  },
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "ai-studios-formation-ia.vercel.app" }],
+        destination: "https://blog.ai-studios.fr/:path*",
+        permanent: true,
+      },
+    ];
   },
   async headers() {
     return [

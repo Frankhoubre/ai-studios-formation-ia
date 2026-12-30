@@ -2,7 +2,7 @@ import { getAllArticles } from "@/lib/articles";
 import { SITE_URL } from "@/lib/constants";
 import { articlePublishedAt } from "@/lib/seo";
 
-export const revalidate = 600;
+export const revalidate = 3600;
 
 // Google News ne lit que les articles des deux derniers jours.
 const WINDOW_MS = 2 * 24 * 60 * 60 * 1000;

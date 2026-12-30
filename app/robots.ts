@@ -16,6 +16,7 @@ const AI_CRAWLERS = [
   "Perplexity-User",
   "Google-Extended",
   "Applebot-Extended",
+  "CCBot",
   "meta-externalagent",
   "Amazonbot",
   "cohere-ai",
@@ -36,8 +37,16 @@ export default function robots(): MetadataRoute.Robots {
       ...AI_CRAWLERS.map((userAgent) => ({
         userAgent,
         allow: "/",
-        disallow: ["/go/"],
+        disallow: ["/api/", "/go/"],
       })),
+      {
+        userAgent: "Bytespider",
+        disallow: "/",
+      },
+      {
+        userAgent: "YisouSpider",
+        disallow: "/",
+      },
     ],
     sitemap: [`${SITE_URL}/sitemap.xml`, `${SITE_URL}/news-sitemap.xml`],
     host: new URL(SITE_URL).host,

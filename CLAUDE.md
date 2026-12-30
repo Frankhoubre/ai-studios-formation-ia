@@ -165,3 +165,11 @@ correct ? Et toujours : **`node .loop_scripts/audit.mjs`**, **`npm run lint`**,
 - **Pas de mise en ligne pour des notes internes** (journal, mémoire, rapport, audit). Elles vont dans `.loop_memory/` et `CLAUDE.md`, que Vercel ignore : un déploiement « Canceled » sur ces commits est normal. Ne pas retirer ce réglage (Ignored Build Step). Une note rangée ailleurs relance un build complet.
 - **Regrouper les changements en un seul push** : chaque mise en ligne reconstruit toutes les pages et repart d'un cache vide.
 - **Pages légères** : n'envoyer au navigateur que les textes et données que la page lit, jamais un fichier de traduction ou un catalogue entier.
+
+## Garde-fous Vercel et crawlers (30 décembre 2026)
+
+- **ISR `revalidate`** : minimum `86400` (24h) sur les pages, `sitemap.ts`, `llms.txt`, `feed.xml` (`news-sitemap.xml` : minimum `3600`). Vérifié par `lib/__tests__/vercel-cost-guard.test.mjs`.
+- **Images** : jamais `"image/avif"` dans `next.config.ts` (`formats: ["image/webp"]` uniquement, `minimumCacheTTL: 2592000`).
+- **Middleware (`proxy.ts`)** : matcher limité strictement à `["/blog"]`, sans log `ai_crawler`. Les redirections d'hôte vont dans `next.config.ts` (`redirects()`).
+- **Crawlers (`app/robots.ts` + Firewall Vercel)** : `Bytespider`, `YisouSpider`, `HTTrack`, `WebCopier`, `CyotekWebCopy` sont bloqués. `AI_CRAWLERS` bloque `/api/` et `/go/`. Ne jamais bloquer `CCBot`, `AhrefsBot`, `meta-webindexer`, `meta-externalagent`, `Googlebot`, `Google-Extended`, `OAI-SearchBot`, `ChatGPT-User`, `GPTBot`, `Claude*`, `Perplexity*`, `Bingbot`, `Applebot`.
+- **Déploiements et Sentry** : regrouper les changements en 1 push/jour au plus (ou date-gating par vagues) ; filtrer le bruit d'extensions navigateur dans les Inbound Filters Sentry.

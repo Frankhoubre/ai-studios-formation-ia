@@ -23,7 +23,7 @@ import {
   DEFAULT_TITLE,
 } from "@/lib/seo";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const homeDescription = DEFAULT_DESCRIPTION;
 

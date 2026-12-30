@@ -2,7 +2,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { BlogListing, blogListingMetadata } from "@/components/BlogListing";
 import { getBlogPageCount } from "@/lib/articles";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 type Props = { params: Promise<{ page: string }> };
 

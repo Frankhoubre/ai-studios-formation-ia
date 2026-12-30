@@ -2,7 +2,7 @@ import { getAllArticles } from "@/lib/articles";
 import { categories } from "@/lib/categories";
 import { FORMATION_FREE_URL, MAIN_SITE_URL, SITE_URL } from "@/lib/constants";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 /**
  * llms.txt — index du site au format Markdown pour les crawlers et

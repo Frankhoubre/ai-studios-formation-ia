@@ -35,7 +35,7 @@ import {
   getTocEntries,
 } from "@/lib/seo";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 type Props = { params: Promise<{ slug: string }> };
 

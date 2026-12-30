@@ -4,7 +4,7 @@ import { getAllArticles } from "@/lib/articles";
 import { categories } from "@/lib/categories";
 import { articleModifiedAt } from "@/lib/seo";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 function getLatestModifiedDate(
   items: { updatedAt: string }[],

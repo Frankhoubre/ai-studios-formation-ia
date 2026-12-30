@@ -17,7 +17,7 @@ import {
   buildMetadata,
 } from "@/lib/seo";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 /** Guides affichés en cartes avant la liste dense. */
 const CARDS = 12;

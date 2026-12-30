@@ -2,7 +2,7 @@ import { getAllArticles } from "@/lib/articles";
 import { SITE_URL } from "@/lib/constants";
 import { articlePublishedAt } from "@/lib/seo";
 
-export const revalidate = 3600;
+export const revalidate = 86400;
 
 const SITE_TITLE = "AI Studios Blog";
 const SITE_DESC =
