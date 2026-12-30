@@ -115,8 +115,8 @@ export const higgsfieldVsRunway: Article = {
       caption: "Combien coûte chaque modèle dans Runway (déc. 2026). Schéma AI Studios.",
       source: "https://runway.com/pricing",
       capturedAt: "2026-12-30",
-      width: 1600,
-      height: 752,
+      width: 1760,
+      height: 1004,
     },
     { type: "h2", id: "tarifs", text: "Prix et crédits relevés le 28 décembre 2026" },
     {
@@ -228,8 +228,8 @@ export const higgsfieldVsRunway: Article = {
       caption: "Higgsfield vs Runway vs ScreenWeaver. Schéma AI Studios.",
       source: "https://runway.com/pricing",
       capturedAt: "2026-12-30",
-      width: 1600,
-      height: 700,
+      width: 1760,
+      height: 904,
     },
     { type: "h2", id: "workflow-et-studio", text: "Cinema Studio 4.0 face à l'écosystème Runway" },
     {
@@ -243,6 +243,16 @@ export const higgsfieldVsRunway: Article = {
     {
       type: "p",
       text: "Si tu hésites encore avec les autres poids lourds du moment, parcours aussi [Higgsfield vs Pika](/blog/higgsfield-vs-pika) et [Kling vs Runway](/blog/kling-vs-runway-comparatif) pour situer ton besoin exact.",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-runway-schema-3.webp",
+      alt: "Guide de zones sûres pour cadrer une scène en 2.39:1, 16:9 et 9:16 sans régénérer",
+      caption: "Cadrage multi-formats 2.39:1, 16:9 et 9:16. Schéma AI Studios.",
+      source: "https://blog.ai-studios.fr",
+      capturedAt: "2026-12-30",
+      width: 1760,
+      height: 924,
     },
     { type: "h2", id: "qui-choisir", text: "Lequel choisir selon ton profil ?" },
     {

@@ -109,8 +109,8 @@ export const higgsfieldVsPika: Article = {
       caption: "Studio multi-modèles vs effets rapides Pika. Schéma AI Studios.",
       source: "https://pika.art/pricing",
       capturedAt: "2026-12-30",
-      width: 1600,
-      height: 852,
+      width: 1760,
+      height: 904,
     },
     { type: "h2", id: "tarifs", text: "Prix et crédits relevés le 28 décembre 2026" },
     {
@@ -234,8 +234,8 @@ export const higgsfieldVsPika: Article = {
       caption: "Higgsfield ou Pika : lequel choisir en 2027 ?. Schéma AI Studios.",
       source: "https://pika.art/pricing",
       capturedAt: "2026-12-30",
-      width: 1600,
-      height: 700,
+      width: 1760,
+      height: 904,
     },
     { type: "h2", id: "licence-et-budget", text: "Le piège à éviter sur la licence commerciale" },
     {
@@ -245,6 +245,16 @@ export const higgsfieldVsPika: Article = {
     {
       type: "p",
       text: "Chez Higgsfield comme chez Pika, vérifie aussi la différence entre **le prix d'appel annuel** et **la facture réelle si tu veux tester un mois**. Si tu produis de manière irrégulière (un clip promo par trimestre, peu importe la saison), garde la flexibilité du mensuel quitte à payer plus cher sur le mois actif, puis coupe l'abonnement.",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-pika-schema-3.webp",
+      alt: "Courbe de rétention d'un clip social 15 secondes structuré avec accroche, action et chute",
+      caption: "Structure d'un clip social 15 s. Schéma AI Studios.",
+      source: "https://blog.ai-studios.fr",
+      capturedAt: "2026-12-30",
+      width: 1760,
+      height: 924,
     },
     { type: "h2", id: "qui-choisir", text: "Lequel choisir selon ton profil ?" },
     {

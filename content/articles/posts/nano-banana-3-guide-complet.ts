@@ -139,8 +139,8 @@ export const nanoBanana3GuideComplet: Article = {
       caption: "Les 6 capacités clés de Nano Banana 3. Schéma AI Studios.",
       source: "https://support.google.com/flow/answer/16352836?hl=fr",
       capturedAt: "2026-12-30",
-      width: 1600,
-      height: 740,
+      width: 1760,
+      height: 848,
     },
     { type: "h2", id: "google-flow", text: "Google Flow : ce qui a changé le 22 décembre 2026" },
     {
@@ -190,8 +190,8 @@ export const nanoBanana3GuideComplet: Article = {
       caption: "Garder le même personnage grâce à Nano Banana 3. Schéma AI Studios.",
       source: "https://support.google.com/flow/answer/16352836?hl=fr",
       capturedAt: "2026-12-30",
-      width: 1600,
-      height: 690,
+      width: 1760,
+      height: 836,
     },
     { type: "h2", id: "prix-et-provenance", text: "Prix API, agrandissement et marquage SynthID/C2PA" },
     {
@@ -245,6 +245,16 @@ export const nanoBanana3GuideComplet: Article = {
     {
       type: "p",
       text: "Sur la transparence, retiens deux sigles utiles : **SynthID** (un filigrane numérique imperceptible dans les pixels) et **C2PA** (les métadonnées Content Credentials qui accompagnent le fichier). Si tu travailles pour une marque française ou une agence, c'est un argument positif : tu ne caches pas l'usage de l'IA, tu documentes une chaîne de production propre.",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/nano-banana-3-guide-complet-schema-3.webp",
+      alt: "Workflow nodal Nano Banana 3 : exploration 1K, édition par calques, export PNG transparent ou SVG",
+      caption: "Pipeline de retouche par calques Nano Banana 3. Schéma AI Studios.",
+      source: "https://blog.ai-studios.fr",
+      capturedAt: "2026-12-30",
+      width: 1760,
+      height: 888,
     },
     { type: "h2", id: "workflow-apprenant", text: "Le workflow en 4 étapes pour arrêter de tout régénérer" },
     {

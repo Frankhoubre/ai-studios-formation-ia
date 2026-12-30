@@ -115,8 +115,8 @@ export const higgsfieldVsOpenart: Article = {
       caption: "OpenArt : paliers, crédits et alerte CGU 4.1. Schéma AI Studios.",
       source: "https://openart.ai/pricing",
       capturedAt: "2026-12-30",
-      width: 1600,
-      height: 776,
+      width: 1760,
+      height: 848,
     },
     { type: "h2", id: "tarifs", text: "Tarifs et promotions vérifiés fin décembre 2026" },
     {
@@ -227,8 +227,8 @@ export const higgsfieldVsOpenart: Article = {
       caption: "Cinema Studio 4.0 vs OpenArt Director Mode. Schéma AI Studios.",
       source: "https://openart.ai/pricing",
       capturedAt: "2026-12-30",
-      width: 1600,
-      height: 700,
+      width: 1760,
+      height: 904,
     },
     { type: "h2", id: "pieges-cgu", text: "Les deux clauses à lire avant de payer" },
     {
@@ -237,6 +237,16 @@ export const higgsfieldVsOpenart: Article = {
         "**Droits commerciaux (CGU 4.1 d'OpenArt).** Ne prends surtout pas OpenArt Starter (12 ou 13 €/mois) pour livrer une campagne client : l'usage commercial ne démarre qu'à **Plus** (32 €/mois en mensuel, 25 € en annuel). Chez Higgsfield, le commercial est coché dès Starter à 19 € HT.",
         "**Remboursement et engagement annuel.** Chez OpenArt (CGU 3.6), un abonnement payé ne se rembourse pas hors obligation légale. Chez Higgsfield, la fenêtre de 7 jours exige d'avoir dépensé zéro crédit (avec jusqu'à 6 % de frais). Dans les deux cas, commence toujours par **un seul mois sans engagement** avant de bloquer une année entière.",
       ],
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-openart-schema-3.webp",
+      alt: "Plan de découpage champ contrechamp à 180 degrés pour des scènes vidéo IA cohérentes",
+      caption: "Préparer un champ contrechamp cohérent. Schéma AI Studios.",
+      source: "https://blog.ai-studios.fr",
+      capturedAt: "2026-12-30",
+      width: 1760,
+      height: 924,
     },
     { type: "h2", id: "qui-choisir", text: "Quel outil choisir selon ton profil ?" },
     {

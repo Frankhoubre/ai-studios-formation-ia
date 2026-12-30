@@ -112,8 +112,8 @@ export const higgsfieldVsHailuoMinimax: Article = {
       caption: "Hailuo MiniMax vs Higgsfield : tickets d'entrée. Schéma AI Studios.",
       source: "https://hailuoai.video/",
       capturedAt: "2026-12-30",
-      width: 1600,
-      height: 710,
+      width: 1760,
+      height: 938,
     },
     { type: "h2", id: "interface-hailuo", text: "Ce que Hailuo / MiniMax met en avant fin décembre 2026" },
     {
@@ -206,8 +206,8 @@ export const higgsfieldVsHailuoMinimax: Article = {
       caption: "Arbitrer entre Hailuo et Higgsfield. Schéma AI Studios.",
       source: "https://hailuoai.video/",
       capturedAt: "2026-12-30",
-      width: 1600,
-      height: 700,
+      width: 1760,
+      height: 904,
     },
     { type: "h2", id: "cinema-studio", text: "Contrôle de plateau : 50 références et multi-moteurs" },
     {
@@ -227,6 +227,16 @@ export const higgsfieldVsHailuoMinimax: Article = {
     {
       type: "p",
       text: "Chez **Hailuo**, tu as une proposition très cohérente pour travailler un plan en **2K 21:9** avec jusqu'à 12 références et un agent intégré. Par contre, en Europe, il reste **indispensable de distinguer deux choses** : l'accès web hébergé par Hailuo (dont les conditions commerciales exactes s'appliquent à ton compte) et les poids ouverts de MiniMax H3 en local. J'ai consacré un article entier à [la licence européenne de MiniMax H3](/blog/minimax-h3-video-rapide-licence-europe) : lis-le avant de télécharger quoi que ce soit pour un client.",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-hailuo-minimax-schema-3.webp",
+      alt: "Répartition d'un quota mensuel vidéo IA entre brouillons rapides et plans hero 1080p",
+      caption: "Arbitrage des crédits vidéo IA. Schéma AI Studios.",
+      source: "https://blog.ai-studios.fr",
+      capturedAt: "2026-12-30",
+      width: 1760,
+      height: 868,
     },
     { type: "h2", id: "qui-choisir", text: "Alors, tu prends lequel ?" },
     {
