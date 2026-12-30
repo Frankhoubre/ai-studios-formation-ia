@@ -242,6 +242,10 @@ export const elevenlabsVsSunoAudioIa: Article = {
       width: 1760,
       height: 924,
     },
+    {
+      type: "p",
+      text: "Associe cette chaîne audio à nos guides [créer un court-métrage IA en 2027](/blog/creer-court-metrage-ia-2027) et [Higgsfield vs Runway](/blog/higgsfield-vs-runway) pour boucler image et son.",
+    },
     { type: "h2", id: "qui-choisir", text: "Quel budget prévoir selon ton profil ?" },
     {
       type: "p",

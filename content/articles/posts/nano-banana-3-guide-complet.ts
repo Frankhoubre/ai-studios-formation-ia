@@ -256,6 +256,10 @@ export const nanoBanana3GuideComplet: Article = {
       width: 1760,
       height: 888,
     },
+    {
+      type: "p",
+      text: "Pour aller plus loin sur le workflow complet, consulte notre guide [créer un court-métrage IA en 2027](/blog/creer-court-metrage-ia-2027) et découvre le programme pratique de la [formation AI Studios](/formation-ia).",
+    },
     { type: "h2", id: "workflow-apprenant", text: "Le workflow en 4 étapes pour arrêter de tout régénérer" },
     {
       type: "p",

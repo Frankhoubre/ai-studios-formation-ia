@@ -256,6 +256,10 @@ export const higgsfieldVsPika: Article = {
       width: 1760,
       height: 924,
     },
+    {
+      type: "p",
+      text: "Compare aussi avec [Higgsfield vs Runway](/blog/higgsfield-vs-runway) et [Higgsfield vs Hailuo MiniMax](/blog/higgsfield-vs-hailuo-minimax) avant de choisir ton abonnement principal.",
+    },
     { type: "h2", id: "qui-choisir", text: "Lequel choisir selon ton profil ?" },
     {
       type: "ul",

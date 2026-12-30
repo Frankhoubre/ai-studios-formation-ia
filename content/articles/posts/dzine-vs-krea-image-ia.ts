@@ -256,6 +256,10 @@ export const dzineVsKreaImageIa: Article = {
       width: 1760,
       height: 888,
     },
+    {
+      type: "p",
+      text: "Pour maîtriser aussi la retouche par calques et la cohérence des visuels, lis [Nano Banana 3 : guide complet](/blog/nano-banana-3-guide-complet) et [Higgsfield vs FLORA](/blog/higgsfield-vs-flora).",
+    },
     { type: "h2", id: "qui-choisir", text: "Quel studio choisir selon ton niveau et ton budget ?" },
     {
       type: "ul",

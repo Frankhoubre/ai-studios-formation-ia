@@ -238,6 +238,10 @@ export const higgsfieldVsHailuoMinimax: Article = {
       width: 1760,
       height: 868,
     },
+    {
+      type: "p",
+      text: "Pour structurer un projet complet du script au montage, lis [créer un court-métrage IA en 2027](/blog/creer-court-metrage-ia-2027) et compare avec [Higgsfield vs Pika](/blog/higgsfield-vs-pika).",
+    },
     { type: "h2", id: "qui-choisir", text: "Alors, tu prends lequel ?" },
     {
       type: "ul",
