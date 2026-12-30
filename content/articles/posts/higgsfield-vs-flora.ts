@@ -108,6 +108,16 @@ export const higgsfieldVsFlora: Article = {
         "FLORA brille dès que ton quotidien implique des chartes de marque, des déclinaisons multi-formats et des allers-retours dans Adobe, Figma ou Blender. Higgsfield garde l'avantage pour un créateur vidéo qui veut générer des séquences cinématiques rapidement dans un seul onglet sans construire son propre graphe nodal.",
       lien: { label: "Découvrir FLORA (lien affilié)", href: FLORA_AFF, sponsored: true },
     },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-flora-schema-1.webp",
+      alt: "Schéma : Higgsfield vs FLORA : studio guidé ou canvas nodal ?. Apprends quand utiliser une interface directe et quand passer à un graphe nodal réutilisable.",
+      caption: "Higgsfield vs FLORA : studio guidé ou canvas nodal ?. Schéma AI Studios.",
+      source: "https://flora.ai/pricing",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 852,
+    },
     { type: "h2", id: "tarifs", text: "Prix et pools d'usage relevés le 28 décembre 2026" },
     {
       type: "p",
@@ -199,6 +209,16 @@ export const higgsfieldVsFlora: Article = {
     {
       type: "p",
       text: "En face, **Higgsfield** assume de ne pas être un outil de design global. Il est bâti pour **sortir des plans vidéo propres vite** : Cinema Studio 4.0 (jusqu'à 50 références, lumière, caméra, palette couleur, son intégré), Anime Studio, et un mur d'Apps en un clic taillées pour la pub produit et la vidéo courte. Tu veux en savoir plus sur la partie purement vidéo ? Jette un œil à [Higgsfield vs Runway](/blog/higgsfield-vs-runway) et [Higgsfield vs Krea](/blog/higgsfield-vs-krea).",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-flora-schema-2.webp",
+      alt: "Schéma : Higgsfield vs FLORA : pour quel profil créatif ?. Ne paie pas un outil nodal d'agence si tu travailles seul sur des clips vidéo courts.",
+      caption: "Higgsfield vs FLORA : pour quel profil créatif ?. Schéma AI Studios.",
+      source: "https://flora.ai/pricing",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 700,
     },
     { type: "h2", id: "qui-choisir", text: "Lequel choisir selon ton métier ?" },
     {

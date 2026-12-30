@@ -105,6 +105,16 @@ export const higgsfieldVsHailuoMinimax: Article = {
         "Si tu produis pour des clients français ou européens et que tu veux des tarifs HT lisibles avant de sortir la carte, Higgsfield est nettement plus rassurant et polyvalent. Hailuo mérite un test pour explorer MiniMax H3, H3 Image et Omni Reference, à condition de vérifier tes droits d'usage et le détail de ta facturation une fois connecté.",
       lien: { label: "Découvrir Higgsfield (lien affilié)", href: HF_AFF, sponsored: true },
     },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-hailuo-minimax-schema-1.webp",
+      alt: "Schéma : Hailuo MiniMax vs Higgsfield : tickets d'entrée. Hailuo affiche « From $9.99/mo » (page souscription redirigée hors compte) face à la grille EU HT Higgsfield.",
+      caption: "Hailuo MiniMax vs Higgsfield : tickets d'entrée. Schéma AI Studios.",
+      source: "https://hailuoai.video/",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 710,
+    },
     { type: "h2", id: "interface-hailuo", text: "Ce que Hailuo / MiniMax met en avant fin décembre 2026" },
     {
       type: "screenshot",
@@ -188,6 +198,16 @@ export const higgsfieldVsHailuoMinimax: Article = {
       ],
       verifieLe: CAPTURE,
       note: "Impossible de comparer le prix en euros/dollars d'un crédit Hailuo sans se connecter au tunnel de paiement. Pense à vérifier ton enveloppe exacte avant tout engagement annuel.",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-hailuo-minimax-schema-2.webp",
+      alt: "Schéma : Arbitrer entre Hailuo et Higgsfield. Si tu ne veux payer qu'un seul outil vidéo IA par mois, regarde la flexibilité.",
+      caption: "Arbitrer entre Hailuo et Higgsfield. Schéma AI Studios.",
+      source: "https://hailuoai.video/",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 700,
     },
     { type: "h2", id: "cinema-studio", text: "Contrôle de plateau : 50 références et multi-moteurs" },
     {

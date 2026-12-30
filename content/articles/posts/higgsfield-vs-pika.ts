@@ -102,6 +102,16 @@ export const higgsfieldVsPika: Article = {
         "Pour multiplier les brouillons avec Pika H3 Flex et démarrer sous la barre des 10 $, Pika fait très bien le travail. Pour enchaîner des plans propres et cohérents avec une vraie logique de réalisation, Higgsfield garde une longueur d'avance, surtout si tu regardes Plus en promo annuelle.",
       lien: { label: "Voir les offres Higgsfield (lien affilié)", href: HF_AFF, sponsored: true },
     },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-pika-schema-1.webp",
+      alt: "Schéma : Studio multi-modèles vs effets rapides Pika. Choisis entre la polyvalence cinéma d'Higgsfield et les effets ludiques accessibles de Pika.",
+      caption: "Studio multi-modèles vs effets rapides Pika. Schéma AI Studios.",
+      source: "https://pika.art/pricing",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 852,
+    },
     { type: "h2", id: "tarifs", text: "Prix et crédits relevés le 28 décembre 2026" },
     {
       type: "p",
@@ -216,6 +226,16 @@ export const higgsfieldVsPika: Article = {
     {
       type: "p",
       text: "Quand tu ouvres **Cinema Studio 4.0** sur Higgsfield, l'interface te parle tout de suite comme un plateau : **50 emplacements de références**, `Film setup`, `Camera`, `Color palette`, `Lighting`, ratio `16:9`, durée `5s`, son `On`, et un bouton clair à 80 crédits pour sortir un plan 1080p. Certes, ça n'a rien de magique si ton prompt est bâclé, mais ça t'oblige à penser comme un réalisateur plutôt que de tirer des dés.",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-pika-schema-2.webp",
+      alt: "Schéma : Higgsfield ou Pika : lequel choisir en 2027 ?. Garde ton premier budget sur l'outil qui correspond vraiment à tes projets.",
+      caption: "Higgsfield ou Pika : lequel choisir en 2027 ?. Schéma AI Studios.",
+      source: "https://pika.art/pricing",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 700,
     },
     { type: "h2", id: "licence-et-budget", text: "Le piège à éviter sur la licence commerciale" },
     {

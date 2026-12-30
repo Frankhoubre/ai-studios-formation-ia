@@ -106,6 +106,16 @@ export const elevenlabsVsSunoAudioIa: Article = {
         "Si tu ne peux payer qu'un seul abonnement pour habiller des vidéos parlées (YouTube, pubs, courts-métrages, formations), ElevenLabs Starter ou Creator est le plus rentable au quotidien. Dès que la musique devient centrale dans ton identité ou que tu veux exporter des pistes séparées, ajoute Suno Pro (7,20 €/mois en annuel).",
       lien: { label: "Essayer ElevenLabs (lien affilié)", href: EL_AFF, sponsored: true },
     },
+    {
+      type: "screenshot",
+      src: "/images/articles/elevenlabs-vs-suno-audio-ia-schema-1.webp",
+      alt: "Schéma : Voix off & doublage vs chansons & Suno Studio. ElevenLabs et Suno ne se remplacent pas : l'un parle et bruite, l'autre compose et arrange.",
+      caption: "Voix off & doublage vs chansons & Suno Studio. Schéma AI Studios.",
+      source: "https://elevenlabs.io/pricing",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 852,
+    },
     { type: "h2", id: "tarifs", text: "Prix et quotas vérifiés le 28 décembre 2026" },
     {
       type: "p",
@@ -211,6 +221,16 @@ export const elevenlabsVsSunoAudioIa: Article = {
     {
       type: "p",
       text: "Pour creuser les réglages propres à chaque plateforme, je t'ai déjà préparé le [guide complet d'ElevenLabs en français](/blog/elevenlabs-guide-complet) et le [guide complet de Suno AI](/blog/suno-guide-complet). Et si tu veux voir comment la musique d'ElevenLabs se situe face à Suno et Stable Audio, relis [ce comparatif musique IA](/blog/elevenlabs-music-v2-stable-audio-suno).",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/elevenlabs-vs-suno-audio-ia-schema-2.webp",
+      alt: "Schéma : ElevenLabs (USD) vs Suno (EUR) : combien prévoir ?. Les offres annuelles Suno économisent jusqu'à 21 % ; ElevenLabs propose une promo 1er mois jusqu'au 12 jan.",
+      caption: "ElevenLabs (USD) vs Suno (EUR) : combien prévoir ?. Schéma AI Studios.",
+      source: "https://elevenlabs.io/pricing",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 752,
     },
     { type: "h2", id: "qui-choisir", text: "Quel budget prévoir selon ton profil ?" },
     {

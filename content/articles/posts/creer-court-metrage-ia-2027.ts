@@ -128,6 +128,16 @@ export const creerCourtMetrageIa2027: Article = {
         "**Montage & mix audio** (ElevenLabs + Suno + éditeur vidéo) : dialogues, voix off, ambiances, bruitages, musique et rythme final.",
       ],
     },
+    {
+      type: "screenshot",
+      src: "/images/articles/creer-court-metrage-ia-2027-schema-1.webp",
+      alt: "Schéma : Créer un court-métrage IA en 4 étapes claires. Le pipeline enseigné sur AI Studios pour passer d'une idée au film fini sans brûler tes crédits.",
+      caption: "Créer un court-métrage IA en 4 étapes claires. Schéma AI Studios.",
+      source: "https://blog.ai-studios.fr/formation-ia",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 710,
+    },
     { type: "h2", id: "etape-1-scenario", text: "Étape 1 : écrire le scénario et verrouiller la bible" },
     {
       type: "p",
@@ -149,6 +159,16 @@ export const creerCourtMetrageIa2027: Article = {
     {
       type: "p",
       text: "En 2027, **Nano Banana 3** (voir notre [guide complet Nano Banana 3](/blog/nano-banana-3-guide-complet)) excelle pour verrouiller tes images clés : références multiples, retouche par objet sans casser le reste de la scène, contrôle des couleurs par code hex, calques et transparence. Génère d'abord une **planche de référence** par personnage (face, profil, trois-quarts, plein pied) et par décor principal. Ne passe à la vidéo que lorsque tu peux aligner toutes tes vignettes fixes côte à côte et lire l'histoire sans le son.",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/creer-court-metrage-ia-2027-schema-2.webp",
+      alt: "Schéma : Budget réaliste d'un court-métrage IA de 2 minutes. Comparaison entre une approche économique (brouillon + mix) et un rendu tout-haut-de-gamme.",
+      caption: "Budget réaliste d'un court-métrage IA de 2 minutes. Schéma AI Studios.",
+      source: "https://blog.ai-studios.fr/formation-ia",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 752,
     },
     { type: "h2", id: "etape-3-video", text: "Étape 3 : générer les plans vidéo en deux passes" },
     {

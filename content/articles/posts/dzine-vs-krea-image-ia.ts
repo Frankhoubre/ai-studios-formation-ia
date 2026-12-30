@@ -107,6 +107,16 @@ export const dzineVsKreaImageIa: Article = {
         "Pour progresser sans budget de départ et maîtriser la retouche, les nodes et l'upscale 22K, Krea reste imbattable. Pour encadrer une production client régulière avec des visuels illimités sur l'année et un suivi Chain of Title clair, Dzine tient une proposition vraiment solide dès Plus ou Pro.",
       lien: { label: "Tester Dzine (lien affilié)", href: DZINE_AFF, sponsored: true },
     },
+    {
+      type: "screenshot",
+      src: "/images/articles/dzine-vs-krea-image-ia-schema-1.webp",
+      alt: "Schéma : Creative Canvas & droits vs Nodes & upscale 22K. Dzine pense en calques et traçabilité client ; Krea excelle en temps réel, LoRA et upscale extrême.",
+      caption: "Creative Canvas & droits vs Nodes & upscale 22K. Schéma AI Studios.",
+      source: "https://www.dzine.ai/pricing/",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 852,
+    },
     { type: "h2", id: "tarifs", text: "Prix et volumes vérifiés le 28 décembre 2026" },
     {
       type: "p",
@@ -225,6 +235,16 @@ export const dzineVsKreaImageIa: Article = {
     {
       type: "p",
       text: "**Krea**, de son côté, brille comme atelier de direction artistique et de retouche : **Krea 3**, rendu temps réel pour ajuster une lumière en direct, **Krea Nodes** pour chaîner tes essais, **entraînement LoRA** pour fixer un style ou un produit, **upscale jusqu'à 22K**, et une intégration poussée avec **MCP** ainsi que des plugins **After Effects, Premiere Pro et Blender**. Si tu veux creuser les limites de Krea sur le gratuit et les offres payantes, relis aussi [mon avis détaillé sur Krea AI](/blog/krea-ai-avis) et le duel [Higgsfield vs Krea](/blog/higgsfield-vs-krea).",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/dzine-vs-krea-image-ia-schema-2.webp",
+      alt: "Schéma : Dzine vs Krea : les vrais paliers d'abonnement. Dzine affiche jusqu'à -22 % en annuel ; Krea affiche des remises annuelles promotionnelles (-40 % à -70 %).",
+      caption: "Dzine vs Krea : les vrais paliers d'abonnement. Schéma AI Studios.",
+      source: "https://www.dzine.ai/pricing/",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 752,
     },
     { type: "h2", id: "qui-choisir", text: "Quel studio choisir selon ton niveau et ton budget ?" },
     {

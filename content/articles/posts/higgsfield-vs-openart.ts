@@ -108,6 +108,16 @@ export const higgsfieldVsOpenart: Article = {
         "Si tu vends des vidéos à des clients et veux maîtriser chaque plan et ton coût réel par rendu, Higgsfield Plus reste plus rigoureux. Si tu veux produire des centaines d'images et déléguer des brouillons vidéo complets en conversation sans découper chaque scène, OpenArt Plus offre un excellent rapport volume/prix.",
       lien: { label: "Tester Higgsfield (lien affilié)", href: HF_AFF, sponsored: true },
     },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-openart-schema-1.webp",
+      alt: "Schéma : OpenArt : paliers, crédits et alerte CGU 4.1. Avant de choisir OpenArt pour un projet client, vérifie la clause commerciale du plan Starter.",
+      caption: "OpenArt : paliers, crédits et alerte CGU 4.1. Schéma AI Studios.",
+      source: "https://openart.ai/pricing",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 776,
+    },
     { type: "h2", id: "tarifs", text: "Tarifs et promotions vérifiés fin décembre 2026" },
     {
       type: "p",
@@ -209,6 +219,16 @@ export const higgsfieldVsOpenart: Article = {
     {
       type: "p",
       text: "Le vrai angle mort d'OpenArt, c'est **la visibilité du coût**. La grille annonce des estimations globales (~50 vidéos sur Starter, ~150 sur Plus), mais en ajoutant « excluding Director ». Si tu veux facturer un client au juste prix, ne pas savoir exactement combien un essai Director va prélever sur ton solde rend la marge difficile à prévoir.",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-openart-schema-2.webp",
+      alt: "Schéma : Cinema Studio 4.0 vs OpenArt Director Mode. Choisis entre la maîtrise vidéo d'Higgsfield et le catalogue image-d'abord d'OpenArt.",
+      caption: "Cinema Studio 4.0 vs OpenArt Director Mode. Schéma AI Studios.",
+      source: "https://openart.ai/pricing",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 700,
     },
     { type: "h2", id: "pieges-cgu", text: "Les deux clauses à lire avant de payer" },
     {

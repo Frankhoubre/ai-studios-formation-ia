@@ -108,6 +108,16 @@ export const higgsfieldVsRunway: Article = {
         "Pour un budget maîtrisé tout au long de l'année sans dépendre des promotions temporaires, Runway Pro ou Max est très difficile à battre grâce au coût unitaire de Gen-4.5 et au rollover sur Max. Pour diriger des plans multi-références avec une vraie ergonomie de plateau et des séries Happy Wan rapides, Higgsfield Plus en promo annuelle reste redoutable.",
       lien: { label: "Découvrir Higgsfield (lien affilié)", href: HF_AFF, sponsored: true },
     },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-runway-schema-1.webp",
+      alt: "Schéma : Combien coûte chaque modèle dans Runway (déc. 2026). Unités officielles (Standard : 625 cr/m, Pro : 2 250 cr/m, Max : 9 500 cr/m avec report 1 mois).",
+      caption: "Combien coûte chaque modèle dans Runway (déc. 2026). Schéma AI Studios.",
+      source: "https://runway.com/pricing",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 752,
+    },
     { type: "h2", id: "tarifs", text: "Prix et crédits relevés le 28 décembre 2026" },
     {
       type: "p",
@@ -210,6 +220,16 @@ export const higgsfieldVsRunway: Article = {
     {
       type: "p",
       text: "En face, chez **Higgsfield**, l'offre **Plus en promo annuelle (30 € HT/mois, 1 200 crédits)** met le crédit à **0,025 € HT** (0,049 € HT au renouvellement mensuel de 59 € HT). Avec la promo sur Happy Wan et Seedance 2.6, ça donne 34 vidéos Seedance 2.6 (~0,88 € HT le clip en annuel promo) ou 240 vidéos Happy Wan (~0,13 € HT). Mais hors promo, si tu ne paies qu'un mois sans engagement à 59 € HT, Runway Pro (35 $ mensuel, sans promo requise) est nettement plus doux pour tester sur un vrai projet.",
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/higgsfield-vs-runway-schema-2.webp",
+      alt: "Schéma : Higgsfield vs Runway vs ScreenWeaver. Trois outils sérieux qui ne répondent pas à la même étape de création.",
+      caption: "Higgsfield vs Runway vs ScreenWeaver. Schéma AI Studios.",
+      source: "https://runway.com/pricing",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 700,
     },
     { type: "h2", id: "workflow-et-studio", text: "Cinema Studio 4.0 face à l'écosystème Runway" },
     {

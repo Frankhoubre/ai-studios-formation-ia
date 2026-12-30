@@ -132,6 +132,16 @@ export const nanoBanana3GuideComplet: Article = {
       verdict:
         "Pour tout nouveau projet de design, d'affiche, de miniature ou de pré-production visuelle, Nano Banana 3 remplace nettement Nano Banana 2 et Pro. Apprends d'abord à travailler par calques et références : c'est là que tu gagnes du temps et de l'argent.",
     },
+    {
+      type: "screenshot",
+      src: "/images/articles/nano-banana-3-guide-complet-schema-1.webp",
+      alt: "Schéma : Les 6 capacités clés de Nano Banana 3. Comprends ce qui rend le successeur de Nano Banana Pro indispensable dans un workflow créatif.",
+      caption: "Les 6 capacités clés de Nano Banana 3. Schéma AI Studios.",
+      source: "https://support.google.com/flow/answer/16352836?hl=fr",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 740,
+    },
     { type: "h2", id: "google-flow", text: "Google Flow : ce qui a changé le 22 décembre 2026" },
     {
       type: "p",
@@ -172,6 +182,16 @@ export const nanoBanana3GuideComplet: Article = {
         "**PNG transparent natif (canal alpha) :** plus besoin de repasser systématiquement par un détourage externe pour isoler un logo, un packshot ou un personnage sur fond transparent.",
         "**Export SVG éditable (Flow et API) :** un vrai gain de temps pour les icônes, stickers, typographies simples et illustrations vectorielles que tu veux redimensionner sans perte.",
       ],
+    },
+    {
+      type: "screenshot",
+      src: "/images/articles/nano-banana-3-guide-complet-schema-2.webp",
+      alt: "Schéma : Garder le même personnage grâce à Nano Banana 3. Quatre étapes reproductibles pour préparer tes images clés avant l'animation vidéo.",
+      caption: "Garder le même personnage grâce à Nano Banana 3. Schéma AI Studios.",
+      source: "https://support.google.com/flow/answer/16352836?hl=fr",
+      capturedAt: "2026-12-30",
+      width: 1600,
+      height: 690,
     },
     { type: "h2", id: "prix-et-provenance", text: "Prix API, agrandissement et marquage SynthID/C2PA" },
     {
