@@ -291,6 +291,7 @@ import { adobeFireflyVideoGuide } from "@/content/articles/posts/adobe-firefly-v
 import { videoIaEducationEnseignants } from "@/content/articles/posts/video-ia-education-enseignants";
 import { motionDesignIa } from "@/content/articles/posts/motion-design-ia";
 import { videoExplicativeIa } from "@/content/articles/posts/video-explicative-ia";
+import { videoIaOpenSource } from "@/content/articles/posts/video-ia-open-source";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -592,4 +593,5 @@ export const articles: Article[] = [
   videoIaEducationEnseignants,
   motionDesignIa,
   videoExplicativeIa,
+  videoIaOpenSource,
 ];
