@@ -10,6 +10,8 @@ Sentry.init({
   // Vie privée (RGPD) : ni IP ni identité des visiteurs, ni cookies, ni corps
   // de requêtes (formulaires, e-mails).
   dataCollection: { userInfo: false, cookies: false, httpBodies: [] },
+  // Limite les rapports aux erreurs issues du domaine du blog.
+  allowUrls: [/^https:\/\/blog\.ai-studios\.fr\//],
   // Bruit tiers (extensions, robots) : voir lib/sentry-noise.ts.
   ignoreErrors: NOISE_PATTERNS,
   beforeSend: (event) => (isNoiseEvent(event) ? null : event),

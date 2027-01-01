@@ -33,3 +33,20 @@ export function isNoiseEvent(event: Pick<ErrorEvent, "exception" | "message">): 
   if (values.some((value) => isNoiseMessage(value.value))) return true;
   return isNoiseMessage(event.message);
 }
+
+// Un `next start` local (localhost) tourne avec NODE_ENV="production" mais
+// ne concerne pas le site public. Branché dans beforeSend de
+// sentry.server.config.ts et sentry.edge.config.ts.
+const LOCAL_HOST = /^(localhost|127(\.\d{1,3}){3}|0\.0\.0\.0|\[::1\]|[\w-]+\.local)$/i;
+
+type LocalEvent = { request?: { url?: string } };
+
+export function isLocalRequest(event: LocalEvent): boolean {
+  const url = event.request?.url;
+  if (typeof url !== "string" || url === "") return false;
+  try {
+    return LOCAL_HOST.test(new URL(url).hostname);
+  } catch {
+    return false;
+  }
+}
