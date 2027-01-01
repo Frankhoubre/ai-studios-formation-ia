@@ -292,6 +292,7 @@ import { videoIaEducationEnseignants } from "@/content/articles/posts/video-ia-e
 import { motionDesignIa } from "@/content/articles/posts/motion-design-ia";
 import { videoExplicativeIa } from "@/content/articles/posts/video-explicative-ia";
 import { videoIaOpenSource } from "@/content/articles/posts/video-ia-open-source";
+import { bRollIa } from "@/content/articles/posts/b-roll-ia";
 
 const beginnerArticles = JSON.parse(
   fs.readFileSync(
@@ -594,4 +595,5 @@ export const articles: Article[] = [
   motionDesignIa,
   videoExplicativeIa,
   videoIaOpenSource,
+  bRollIa,
 ];
