@@ -2158,3 +2158,6 @@ Format : `DATE | TYPE | branche → main | commit | articles | déploiement`
 
 ## 2027-01-01 : b-roll-ia
 - Ligne 99 du plan (Workflow, tutoriel), KW « b-roll ia ». J98 formation-video-ia-cpf sautée (règle pas de financement CPF). Commit `07cc65d`, IndexNow 322 URLs. 4 captures officielles (YouTube x2, Runway, AI Act), hero Nano Banana 2 route de col ardéchoise dans la brume.
+
+## 2027-01-02 : video-linkedin-ia
+- Ligne 100 du plan (Social, use case), KW « vidéo linkedin ia ». Commit `1402362`, IndexNow 323 URLs. 5 captures officielles de l'aide LinkedIn (specs, bouillie d'IA, C2PA recadrée sans l'exemple de profil réel, sous-titres SRT, specs pub), hero Nano Banana 2 cabinet comptable nantais sous poutres.
